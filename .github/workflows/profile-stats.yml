@@ -1,0 +1,47 @@
+name: Refresh profile stats
+
+on:
+  schedule:
+    - cron: "23 10 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: profile-stats
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      CARD_STYLE: disable_animations=true&card_width=400&border_radius=12&bg_color=11161e&border_color=293342&title_color=b9abff&text_color=e2e8f0
+
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - name: Generate activity card
+        uses: readme-tools/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&custom_title=GitHub%20activity&hide_rank=true&${{ env.CARD_STYLE }}
+          path: assets/github-activity.svg
+          fail_on_error: true
+
+      - name: Generate languages card
+        uses: readme-tools/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&custom_title=Top%20languages&layout=compact&langs_count=6&${{ env.CARD_STYLE }}
+          path: assets/github-languages.svg
+          fail_on_error: true
+
+      - name: Publish both cards
+        run: |
+          git add assets/github-activity.svg assets/github-languages.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh profile stats cards'
+          git push origin HEAD:main
