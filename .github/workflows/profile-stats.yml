@@ -24,7 +24,7 @@ jobs:
         uses: readme-tools/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&custom_title=GitHub%20activity&hide_rank=true&${{ env.CARD_STYLE }}
+          options: username=${{ github.repository_owner }}&custom_title=GitHub%20activity&hide=issues,contribs&hide_rank=true&number_format=long&${{ env.CARD_STYLE }}
           path: assets/github-activity.svg
           fail_on_error: true
 
@@ -38,6 +38,7 @@ jobs:
 
       - name: Publish both cards
         run: |
+          sed -i 's/[[:blank:]]\+$//' assets/github-{activity,languages}.svg
           git add assets/github-activity.svg assets/github-languages.svg
           if git diff --cached --quiet; then
             exit 0
