@@ -1,15 +1,15 @@
 
       <svg
         width="400"
-        height="195"
-        viewBox="0 0 400 195"
+        height="145"
+        viewBox="0 0 400 145"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
         aria-labelledby="descId"
       >
         <title id="titleId">GitHub activity, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 406, Total Commits  (last year) : 1350, Total PRs: 9, Total Issues: 0, Contributed to (last year): 0</desc>
+        <desc id="descId">Total Stars Earned: 406, Total Commits  (last year) : 1352, Total PRs: 9</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -20,7 +20,7 @@
             /* Selector detects Firefox */
             .header { font-size: 15.5px; }
           }
-          
+
     .stat {
       font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #e2e8f0;
     }
@@ -42,7 +42,7 @@
     .rank-percentile-text {
       font-size: 16px;
     }
-    
+
     .not_bold { font-weight: 400 }
     .bold { font-weight: 700 }
     .icon {
@@ -67,20 +67,20 @@
       transform: rotate(-90deg);
       animation: rankAnimation 1s forwards ease-in-out;
     }
-    
+
     @keyframes rankAnimation {
       from {
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 107.53773934863919;
+        stroke-dashoffset: 107.53225356699224;
       }
     }
-  
-  
-          
 
-          
+
+
+
+
       /* Animations */
       @keyframes scaleInAnimation {
         from {
@@ -98,16 +98,16 @@
           opacity: 1;
         }
       }
-    
+
           * { animation-duration: 0s !important; animation-delay: 0s !important; }
         </style>
 
-        
+
         <defs>
-          
-          
+
+
         </defs>
-        
+
 
         <rect
           data-testid="card-bg"
@@ -122,7 +122,7 @@
           stroke-opacity="1"
         />
 
-        
+
       <g
         data-testid="card-title"
         transform="translate(25, 35)"
@@ -136,18 +136,18 @@
       >GitHub activity</text>
     </g>
       </g>
-    
+
 
         <g
           data-testid="main-card-body"
           transform="translate(0, 55)"
         >
-          
-    
+
+
     <svg x="0" y="0">
       <g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms" transform="translate(25, 0)">
-      
+
       <text class="stat  bold"  y="12.5">Total Stars Earned:</text>
       <text
         class="stat  bold"
@@ -158,18 +158,18 @@
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
-      
+
       <text class="stat  bold"  y="12.5">Total Commits (last year):</text>
       <text
         class="stat  bold"
         x="204.01"
         y="12.5"
         data-testid="commits"
-      >1.4k</text>
+      >1352</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
-      
+
       <text class="stat  bold"  y="12.5">Total PRs:</text>
       <text
         class="stat  bold"
@@ -178,31 +178,8 @@
         data-testid="prs"
       >9</text>
     </g>
-  </g><g transform="translate(0, 75)">
-    <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
-      
-      <text class="stat  bold"  y="12.5">Total Issues:</text>
-      <text
-        class="stat  bold"
-        x="204.01"
-        y="12.5"
-        data-testid="issues"
-      >0</text>
-    </g>
-  </g><g transform="translate(0, 100)">
-    <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
-      
-      <text class="stat  bold"  y="12.5">Contributed to (last year):</text>
-      <text
-        class="stat  bold"
-        x="204.01"
-        y="12.5"
-        data-testid="contribs"
-      >0</text>
-    </g>
   </g>
     </svg>
-  
+
         </g>
       </svg>
-    
