@@ -121,18 +121,12 @@ I'm a **passionate software developer** 🌟 with a strong enthusiasm for **cont
 </a>
 </p>
 
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">MY GITHUB STATS 📈</h2></summary>
-  </ul>
-</div>
-
+<h2 align="center">GitHub stats</h2>
 
 <p align="center">
-<a href="https://github.com/lucast1574">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=lucast1574&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=lucast1574&layout=compact&langs_count=8&theme=algolia"/>
-</a>
+  <img src="assets/github-activity.svg" alt="GitHub activity summary for Lucas Santillan">
 </p>
 
-
+<p align="center">
+  <img src="assets/github-languages.svg" alt="Most-used languages across Lucas Santillan’s public repositories">
+</p>
