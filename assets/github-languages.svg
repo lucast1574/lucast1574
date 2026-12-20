@@ -4,11 +4,11 @@
 <g fill="#e2e8f0" font-size="12"><text x="24" y="60">Rust</text>
 <text x="185" y="60" text-anchor="end">75.2%</text>
 <rect x="24" y="67" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="24" y="67" width="121.07" height="5" rx="2" fill="#dea584"/></g>
+<rect x="24" y="67" width="121.06" height="5" rx="2" fill="#dea584"/></g>
 <g fill="#e2e8f0" font-size="12"><text x="205" y="60">TypeScript</text>
 <text x="366" y="60" text-anchor="end">8.7%</text>
 <rect x="205" y="67" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="205" y="67" width="14.00" height="5" rx="2" fill="#3178c6"/></g>
+<rect x="205" y="67" width="14.01" height="5" rx="2" fill="#3178c6"/></g>
 <g fill="#e2e8f0" font-size="12"><text x="24" y="97">JavaScript</text>
 <text x="185" y="97" text-anchor="end">4.4%</text>
 <rect x="24" y="104" width="161" height="5" rx="2" fill="#293342"/>
