@@ -4,25 +4,25 @@
 <g fill="#e2e8f0" font-size="12"><text x="24" y="60">Rust</text>
 <text x="185" y="60" text-anchor="end">75.2%</text>
 <rect x="24" y="67" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="24" y="67" width="161.00" height="5" rx="2" fill="#dea584"/></g>
+<rect x="24" y="67" width="121.07" height="5" rx="2" fill="#dea584"/></g>
 <g fill="#e2e8f0" font-size="12"><text x="205" y="60">TypeScript</text>
 <text x="366" y="60" text-anchor="end">8.7%</text>
 <rect x="205" y="67" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="205" y="67" width="18.62" height="5" rx="2" fill="#3178c6"/></g>
+<rect x="205" y="67" width="14.00" height="5" rx="2" fill="#3178c6"/></g>
 <g fill="#e2e8f0" font-size="12"><text x="24" y="97">JavaScript</text>
 <text x="185" y="97" text-anchor="end">4.4%</text>
 <rect x="24" y="104" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="24" y="104" width="9.47" height="5" rx="2" fill="#f1e05a"/></g>
+<rect x="24" y="104" width="7.12" height="5" rx="2" fill="#f1e05a"/></g>
 <g fill="#e2e8f0" font-size="12"><text x="205" y="97">Go</text>
 <text x="366" y="97" text-anchor="end">4.0%</text>
 <rect x="205" y="104" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="205" y="104" width="8.56" height="5" rx="2" fill="#00ADD8"/></g>
+<rect x="205" y="104" width="6.44" height="5" rx="2" fill="#00ADD8"/></g>
 <g fill="#e2e8f0" font-size="12"><text x="24" y="134">Dart</text>
 <text x="185" y="134" text-anchor="end">3.2%</text>
 <rect x="24" y="141" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="24" y="141" width="6.94" height="5" rx="2" fill="#00B4AB"/></g>
+<rect x="24" y="141" width="5.22" height="5" rx="2" fill="#00B4AB"/></g>
 <g fill="#e2e8f0" font-size="12"><text x="205" y="134">Python</text>
 <text x="366" y="134" text-anchor="end">2.1%</text>
 <rect x="205" y="141" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="205" y="141" width="4.40" height="5" rx="2" fill="#3572A5"/></g>
+<rect x="205" y="141" width="3.31" height="5" rx="2" fill="#3572A5"/></g>
 </svg>

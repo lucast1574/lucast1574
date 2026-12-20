@@ -79,7 +79,7 @@ if __name__ == "__main__":
         calendar.feed(response.read().decode())
     days = calendar.days()
     langs = languages(USER)
-    profile = {"days": days, "languages": json.loads(Path("assets/profile.json").read_text())["languages"], "code": langs}
+    profile = {"days": days, "code": langs}
     Path("assets/github-languages.svg").write_text(card(langs))
     Path("assets/contributions.svg").write_text(graph(days))
     Path("assets/profile.json").write_text(json.dumps(profile, separators=(",", ":")) + "\n")

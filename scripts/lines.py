@@ -80,7 +80,7 @@ def card(langs):
              '<text x="24" y="33" font-size="18" font-weight="600" fill="#c8fa73">Top languages · lines of code</text>']
     for i, lang in enumerate(langs[:6]):
         x, y = 24 + 181 * (i % 2), 60 + 37 * (i // 2)
-        width = 161 * lang["lines"] / langs[0]["lines"]
+        width = 161 * lang["lines"] / total
         parts.append(f"""<g fill="#e2e8f0" font-size="12"><text x="{x}" y="{y}">{escape(lang['name'])}</text>
 <text x="{x+161}" y="{y}" text-anchor="end">{lang['lines']/total:.1%}</text>
 <rect x="{x}" y="{y+7}" width="161" height="5" rx="2" fill="#293342"/>
