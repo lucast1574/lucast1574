@@ -68,32 +68,32 @@ def languages():
 
 
 def graph(days):
-    colors = ["#212830", "#0e4429", "#006d32", "#26a641", "#39d353"]
-    cells, peaks = [], {}
+    colors = ["#202832", "#29462f", "#478044", "#86bc4d", "#c8fa73"]
+    weeks = []
     offset = (date.fromisoformat(days[0][0]).weekday() + 1) % 7
     for i, (day, level, count) in enumerate(days, offset):
         col, row = divmod(i, 7)
         x, y = 24 + 16 * col, 58 + 16 * row
-        cells.append(f'<rect x="{x}" y="{y}" width="13" height="13" rx="3" fill="{colors[level]}"><title>{day} · {count}</title></rect>')
-        if col not in peaks or count > peaks[col][0]:
-            peaks[col] = (count, f'{x + 6} {y + 6}')
-    route = [point for _, point in peaks.values()]
-    width = 48 + len(route) * 16
+        if col == len(weeks):
+            weeks.append([])
+        weeks[col].append(f'<rect x="{x}" y="{y}" width="13" height="13" rx="3" fill="{colors[level]}"><title>{day} · {count}</title></rect>')
+    columns = [f'<g style="animation-delay:{i * 65}ms">{"".join(week)}</g>' for i, week in enumerate(weeks)]
+    width = 48 + len(weeks) * 16
     total = sum(day[2] for day in days)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 194" role="img">
 <title>{USER} · {total:,} contributions · {days[0][0]} – {days[-1][0]}</title>
 <style>
-.trail {{stroke-dasharray:4 96; animation:travel 14s linear infinite}}
-@keyframes travel {{from {{stroke-dashoffset:4}} to {{stroke-dashoffset:-100}}}}
-@media(prefers-reduced-motion:reduce) {{.trail {{display:none}}}}
+@media(prefers-reduced-motion:no-preference) {{
+  #weeks > g {{animation:light 9s ease-in-out infinite}}
+  @keyframes light {{0%, 12%, 100% {{opacity:1}} 5% {{opacity:.58}}}}
+}}
 </style>
-<rect width="100%" height="100%" rx="12" fill="#0d1117"/>
+<rect width="100%" height="100%" rx="12" fill="#0c1219"/>
 <g font-family="system-ui,sans-serif" font-size="16">
-<text x="24" y="35" fill="#f0f6fc">{total:,} contributions · @{USER}</text>
+<text x="24" y="35" fill="#c8fa73" font-weight="600">{total:,} contributions · @{USER}</text>
 <text x="{width-24}" y="35" text-anchor="end" fill="#b1bac4">{days[0][0]} – {days[-1][0]}</text>
 </g>
-{chr(10).join(cells)}
-<path class="trail" pathLength="100" fill="none" stroke="#c7a4ff" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" d="M{' L'.join(route)}"/>
+<g id="weeks">{chr(10).join(columns)}</g>
 </svg>
 """
 

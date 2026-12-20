@@ -1,18 +1,9 @@
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h1 style="display: inline-block; color: red">Hi 👋, I'm <span style="color: blue">Lucas Santillan</span></h1></summary>
-  </ul>
-</div>
+<h1 align="center">Lucas Santillan</h1>
 
 <p align="center">
   <a href="https://lucas.santillan.pro">
     <img src="assets/portfolio.svg" width="100%" alt="Explore my portfolio — Lucas Santillan — lucas.santillan.pro">
   </a>
-</p>
-
-<!-- Banner -->
-<p align="center">
-  <img src="https://github.com/Luc4st1574/Luc4st1574/blob/main/1705114483615.jpeg" alt="Banner">
 </p>
 
 <img src="assets/contributions.svg" width="100%" alt="Daily GitHub contributions by lucast1574 over the past year">
