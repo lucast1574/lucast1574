@@ -2,7 +2,7 @@ name: Refresh profile stats
 
 on:
   schedule:
-    - cron: "23 10 * * *"
+    - cron: "8,23,38,53 * * * *"
   workflow_dispatch:
 
 concurrency:
@@ -28,13 +28,14 @@ jobs:
           path: assets/github-activity.svg
           fail_on_error: true
 
-      - name: Generate languages card
-        uses: readme-tools/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&custom_title=Top%20languages&layout=compact&langs_count=6&${{ env.CARD_STYLE }}
-          path: assets/github-languages.svg
-          fail_on_error: true
+          path: .counts
+          key: lines-${{ hashFiles('scripts/lines.py') }}-${{ github.sha }}
+          restore-keys: lines-${{ hashFiles('scripts/lines.py') }}-
+
+      - name: Install line counter
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq cloc
 
       - name: Generate public calendar and portfolio data
         env:

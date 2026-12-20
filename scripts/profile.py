@@ -1,10 +1,9 @@
 """Publish only public GitHub calendar data and language totals."""
-from collections import Counter
+from lines import languages, card
 from datetime import date
 from html.parser import HTMLParser
 import json
 from pathlib import Path
-import subprocess
 from urllib.request import Request, urlopen
 
 USER = "lucast1574"
@@ -40,31 +39,6 @@ class Calendar(HTMLParser):
         if (date.fromisoformat(days[-1][0]) - date.fromisoformat(days[0][0])).days != len(days) - 1:
             raise ValueError("Non-contiguous calendar")
         return days
-
-
-def languages():
-    query = """query($login: String!, $endCursor: String) {
-      user(login: $login) {
-        repositories(first: 100, after: $endCursor, privacy: PUBLIC, isFork: false, ownerAffiliations: OWNER) {
-          pageInfo { hasNextPage endCursor }
-          nodes { primaryLanguage { name color } }
-        }
-      }
-    }"""
-    raw = subprocess.check_output(["gh", "api", "graphql", "--paginate", "--slurp",
-                                   "-f", "query=" + query, "-f", "login=" + USER])
-    counts = Counter()
-    colors = {}
-    for page in json.loads(raw):
-        for repo in page["data"]["user"]["repositories"]["nodes"]:
-            lang = repo["primaryLanguage"]
-            if lang and lang["name"] not in {"HTML", "CSS", "Dockerfile"}:
-                counts[lang["name"]] += 1
-                colors[lang["name"]] = lang["color"] or "#8b949e"
-    if not counts:
-        raise ValueError("No language data")
-    return [dict(name=name, count=count, color=colors[name])
-            for name, count in sorted(counts.items(), key=lambda entry: (-entry[1], entry[0]))]
 
 
 def graph(days):
@@ -104,6 +78,8 @@ if __name__ == "__main__":
     with urlopen(request, timeout=20) as response:
         calendar.feed(response.read().decode())
     days = calendar.days()
-    profile = {"days": days, "languages": languages()}
+    langs = languages(USER)
+    profile = {"days": days, "languages": json.loads(Path("assets/profile.json").read_text())["languages"], "code": langs}
+    Path("assets/github-languages.svg").write_text(card(langs))
     Path("assets/contributions.svg").write_text(graph(days))
     Path("assets/profile.json").write_text(json.dumps(profile, separators=(",", ":")) + "\n")
