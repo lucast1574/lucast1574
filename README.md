@@ -15,10 +15,7 @@
   <img src="https://github.com/Luc4st1574/Luc4st1574/blob/main/1705114483615.jpeg" alt="Banner">
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.danielavila.me/api/contribution-animation?theme=dark">
-  <img alt="Animated contribution graph: a snake, a hopping pixel character or Pac-Man, picked at random on each load" src="https://www.danielavila.me/api/contribution-animation" width="100%">
-</picture>
+<img src="assets/contributions.svg" width="100%" alt="Daily GitHub contributions by lucast1574 over the past year">
 
 #
 
