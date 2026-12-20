@@ -58,6 +58,8 @@ def languages(user):
     branches, colors = [], {}
     for page in json.loads(raw):
         for repo in page["data"]["user"]["repositories"]["nodes"]:
+            if repo["nameWithOwner"] == f"{user}/nexode-desktop":  # Retired Orbit prototype
+                continue
             if repo["defaultBranchRef"]:
                 branches.append((repo["nameWithOwner"], repo["defaultBranchRef"]["target"]["oid"]))
             for lang in repo["languages"]["nodes"]:
