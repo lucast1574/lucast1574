@@ -1,246 +1,28 @@
-
-      <svg
-        width="400"
-        height="165"
-        viewBox="0 0 400 165"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-        role="img"
-        aria-labelledby="descId"
-      >
-        <title id="titleId"></title>
-        <desc id="descId"></desc>
-        <style>
-          .header {
-            font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #b9abff;
-            animation: fadeInAnimation 0.8s ease-in-out forwards;
-          }
-          @supports(-moz-appearance: auto) {
-            /* Selector detects Firefox */
-            .header { font-size: 15.5px; }
-          }
-
-    @keyframes slideInAnimation {
-      from {
-        width: 0;
-      }
-      to {
-        width: calc(100%-100px);
-      }
-    }
-    @keyframes growWidthAnimation {
-      from {
-        width: 0;
-      }
-      to {
-        width: 100%;
-      }
-    }
-    .stat {
-      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #e2e8f0;
-    }
-    @supports(-moz-appearance: auto) {
-      /* Selector detects Firefox */
-      .stat { font-size:12px; }
-    }
-    .bold { font-weight: 700 }
-    .lang-name {
-      font: 400 11px "Segoe UI", Ubuntu, Sans-Serif;
-      fill: #e2e8f0;
-    }
-    .stagger {
-      opacity: 0;
-      animation: fadeInAnimation 0.3s ease-in-out forwards;
-    }
-    #rect-mask rect{
-      animation: slideInAnimation 1s ease-in-out forwards;
-    }
-    .lang-progress{
-      animation: growWidthAnimation 0.6s ease-in-out forwards;
-    }
-    .progress-background { fill: #ddd; }
-
-
-
-
-      /* Animations */
-      @keyframes scaleInAnimation {
-        from {
-          transform: translate(-5px, 5px) scale(0);
-        }
-        to {
-          transform: translate(-5px, 5px) scale(1);
-        }
-      }
-      @keyframes fadeInAnimation {
-        from {
-          opacity: 0;
-        }
-        to {
-          opacity: 1;
-        }
-      }
-
-          * { animation-duration: 0s !important; animation-delay: 0s !important; }
-        </style>
-
-
-        <defs>
-
-
-        </defs>
-
-
-        <rect
-          data-testid="card-bg"
-          class="card-bg"
-          x="0.5"
-          y="0.5"
-          rx="12"
-          height="99%"
-          stroke="#293342"
-          width="399"
-          fill="#11161e"
-          stroke-opacity="1"
-        />
-
-
-      <g
-        data-testid="card-title"
-        transform="translate(25, 35)"
-      >
-        <g transform="translate(0, 0)">
-      <text
-        x="0"
-        y="0"
-        class="header"
-        data-testid="header"
-      >Top languages</text>
-    </g>
-      </g>
-
-
-        <g
-          data-testid="main-card-body"
-          transform="translate(0, 55)"
-        >
-
-    <svg data-testid="lang-items" x="25">
-
-
-      <mask id="rect-mask">
-          <rect x="0" y="0" width="350" height="8" fill="white" rx="5"/>
-        </mask>
-
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="0"
-          y="0"
-          width="270.89"
-          height="8"
-          fill="#dea584"
-        />
-
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="270.89"
-          y="0"
-          width="28.83"
-          height="8"
-          fill="#3178c6"
-        />
-
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="299.71999999999997"
-          y="0"
-          width="19.2"
-          height="8"
-          fill="#f1e05a"
-        />
-
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="318.91999999999996"
-          y="0"
-          width="13.63"
-          height="8"
-          fill="#00B4AB"
-        />
-
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="332.54999999999995"
-          y="0"
-          width="19.48"
-          height="8"
-          fill="#00ADD8"
-        />
-
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="342.03"
-          y="0"
-          width="17.97"
-          height="8"
-          fill="#3572A5"
-        />
-
-
-    <g transform="translate(0, 25)">
-      <g transform="translate(0, 0)"><g transform="translate(0, 0)">
-    <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#dea584" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Rust 77.40%
-      </text>
-    </g>
-  </g><g transform="translate(0, 25)">
-    <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#3178c6" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 8.24%
-      </text>
-    </g>
-  </g><g transform="translate(0, 50)">
-    <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#f1e05a" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 5.48%
-      </text>
-    </g>
-  </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
-    <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#00B4AB" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Dart 3.90%
-      </text>
-    </g>
-  </g><g transform="translate(0, 25)">
-    <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#00ADD8" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Go 2.71%
-      </text>
-    </g>
-  </g><g transform="translate(0, 50)">
-    <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#3572A5" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 2.28%
-      </text>
-    </g>
-  </g></g>
-    </g>
-
-    </svg>
-
-        </g>
-      </svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 165" width="400" height="165" font-family="system-ui,sans-serif">
+<rect x=".5" y=".5" width="399" height="164" rx="12" fill="#11161e" stroke="#293342"/>
+<text x="24" y="33" font-size="18" font-weight="600" fill="#c8fa73">Top languages · lines of code</text>
+<g fill="#e2e8f0" font-size="12"><text x="24" y="60">Rust</text>
+<text x="185" y="60" text-anchor="end">75.2%</text>
+<rect x="24" y="67" width="161" height="5" rx="2" fill="#293342"/>
+<rect x="24" y="67" width="161.00" height="5" rx="2" fill="#dea584"/></g>
+<g fill="#e2e8f0" font-size="12"><text x="205" y="60">TypeScript</text>
+<text x="366" y="60" text-anchor="end">8.7%</text>
+<rect x="205" y="67" width="161" height="5" rx="2" fill="#293342"/>
+<rect x="205" y="67" width="18.62" height="5" rx="2" fill="#3178c6"/></g>
+<g fill="#e2e8f0" font-size="12"><text x="24" y="97">JavaScript</text>
+<text x="185" y="97" text-anchor="end">4.4%</text>
+<rect x="24" y="104" width="161" height="5" rx="2" fill="#293342"/>
+<rect x="24" y="104" width="9.47" height="5" rx="2" fill="#f1e05a"/></g>
+<g fill="#e2e8f0" font-size="12"><text x="205" y="97">Go</text>
+<text x="366" y="97" text-anchor="end">4.0%</text>
+<rect x="205" y="104" width="161" height="5" rx="2" fill="#293342"/>
+<rect x="205" y="104" width="8.56" height="5" rx="2" fill="#00ADD8"/></g>
+<g fill="#e2e8f0" font-size="12"><text x="24" y="134">Dart</text>
+<text x="185" y="134" text-anchor="end">3.2%</text>
+<rect x="24" y="141" width="161" height="5" rx="2" fill="#293342"/>
+<rect x="24" y="141" width="6.94" height="5" rx="2" fill="#00B4AB"/></g>
+<g fill="#e2e8f0" font-size="12"><text x="205" y="134">Python</text>
+<text x="366" y="134" text-anchor="end">2.1%</text>
+<rect x="205" y="141" width="161" height="5" rx="2" fill="#293342"/>
+<rect x="205" y="141" width="4.40" height="5" rx="2" fill="#3572A5"/></g>
+</svg>
