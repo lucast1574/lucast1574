@@ -2,27 +2,27 @@
 <rect x=".5" y=".5" width="399" height="164" rx="12" fill="#11161e" stroke="#293342"/>
 <text x="24" y="33" font-size="18" font-weight="600" fill="#c8fa73">Top languages · lines of code</text>
 <g fill="#e2e8f0" font-size="12"><text x="24" y="60">TypeScript</text>
-<text x="185" y="60" text-anchor="end">34.3%</text>
+<text x="185" y="60" text-anchor="end">34.2%</text>
 <rect x="24" y="67" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="24" y="67" width="55.25" height="5" rx="2" fill="#3178c6"/></g>
+<rect x="24" y="67" width="55.13" height="5" rx="2" fill="#3178c6"/></g>
 <g fill="#e2e8f0" font-size="12"><text x="205" y="60">JavaScript</text>
 <text x="366" y="60" text-anchor="end">17.8%</text>
 <rect x="205" y="67" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="205" y="67" width="28.71" height="5" rx="2" fill="#f1e05a"/></g>
+<rect x="205" y="67" width="28.65" height="5" rx="2" fill="#f1e05a"/></g>
 <g fill="#e2e8f0" font-size="12"><text x="24" y="97">Go</text>
-<text x="185" y="97" text-anchor="end">16.4%</text>
+<text x="185" y="97" text-anchor="end">16.5%</text>
 <rect x="24" y="104" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="24" y="104" width="26.40" height="5" rx="2" fill="#00ADD8"/></g>
+<rect x="24" y="104" width="26.55" height="5" rx="2" fill="#00ADD8"/></g>
 <g fill="#e2e8f0" font-size="12"><text x="205" y="97">Dart</text>
 <text x="366" y="97" text-anchor="end">13.3%</text>
 <rect x="205" y="104" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="205" y="104" width="21.39" height="5" rx="2" fill="#00B4AB"/></g>
+<rect x="205" y="104" width="21.47" height="5" rx="2" fill="#00B4AB"/></g>
 <g fill="#e2e8f0" font-size="12"><text x="24" y="134">Python</text>
 <text x="185" y="134" text-anchor="end">8.4%</text>
 <rect x="24" y="141" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="24" y="141" width="13.58" height="5" rx="2" fill="#3572A5"/></g>
+<rect x="24" y="141" width="13.55" height="5" rx="2" fill="#3572A5"/></g>
 <g fill="#e2e8f0" font-size="12"><text x="205" y="134">C#</text>
 <text x="366" y="134" text-anchor="end">4.8%</text>
 <rect x="205" y="141" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="205" y="141" width="7.73" height="5" rx="2" fill="#7355dd"/></g>
+<rect x="205" y="141" width="7.71" height="5" rx="2" fill="#7355dd"/></g>
 </svg>
