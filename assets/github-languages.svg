@@ -4,25 +4,25 @@
 <g fill="#e2e8f0" font-size="12"><text x="24" y="60">TypeScript</text>
 <text x="185" y="60" text-anchor="end">33.6%</text>
 <rect x="24" y="67" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="24" y="67" width="54.16" height="5" rx="2" fill="#3178c6"/></g>
+<rect x="24" y="67" width="54.13" height="5" rx="2" fill="#3178c6"/></g>
 <g fill="#e2e8f0" font-size="12"><text x="205" y="60">JavaScript</text>
 <text x="366" y="60" text-anchor="end">17.6%</text>
 <rect x="205" y="67" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="205" y="67" width="28.33" height="5" rx="2" fill="#f1e05a"/></g>
+<rect x="205" y="67" width="28.29" height="5" rx="2" fill="#f1e05a"/></g>
 <g fill="#e2e8f0" font-size="12"><text x="24" y="97">Go</text>
-<text x="185" y="97" text-anchor="end">16.6%</text>
+<text x="185" y="97" text-anchor="end">16.7%</text>
 <rect x="24" y="104" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="24" y="104" width="26.79" height="5" rx="2" fill="#00ADD8"/></g>
+<rect x="24" y="104" width="26.88" height="5" rx="2" fill="#00ADD8"/></g>
 <g fill="#e2e8f0" font-size="12"><text x="205" y="97">Dart</text>
 <text x="366" y="97" text-anchor="end">14.0%</text>
 <rect x="205" y="104" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="205" y="104" width="22.53" height="5" rx="2" fill="#00B4AB"/></g>
+<rect x="205" y="104" width="22.51" height="5" rx="2" fill="#00B4AB"/></g>
 <g fill="#e2e8f0" font-size="12"><text x="24" y="134">Python</text>
-<text x="185" y="134" text-anchor="end">8.3%</text>
+<text x="185" y="134" text-anchor="end">8.2%</text>
 <rect x="24" y="141" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="24" y="141" width="13.29" height="5" rx="2" fill="#3572A5"/></g>
+<rect x="24" y="141" width="13.27" height="5" rx="2" fill="#3572A5"/></g>
 <g fill="#e2e8f0" font-size="12"><text x="205" y="134">C#</text>
 <text x="366" y="134" text-anchor="end">4.7%</text>
 <rect x="205" y="141" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="205" y="141" width="7.57" height="5" rx="2" fill="#7355dd"/></g>
+<rect x="205" y="141" width="7.55" height="5" rx="2" fill="#7355dd"/></g>
 </svg>
