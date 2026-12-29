@@ -1,6 +1,5 @@
 """Count code on public default branches. Never execute or unpack repository paths."""
 from collections import Counter
-from html import escape
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import json
@@ -44,26 +43,37 @@ def count_branch(item):
     return counts
 
 
-def languages(user):
-    query = """query($login: String!, $endCursor: String) {
+def public_stats(user):
+    query = """query($login: String!, $prs: String!, $endCursor: String) {
+      search(query: $prs, type: ISSUE, first: 1) { issueCount }
       user(login: $login) {
+        contributionsCollection { totalCommitContributions }
         repositories(first: 100, after: $endCursor, privacy: PUBLIC, isFork: false, ownerAffiliations: OWNER) {
           pageInfo { hasNextPage endCursor }
-          nodes { nameWithOwner defaultBranchRef { target { oid } } languages(first: 50) { nodes { name color } } }
+          nodes { stargazerCount nameWithOwner defaultBranchRef { target { oid } } languages(first: 50) { nodes { name color } } }
         }
       }
     }"""
     raw = subprocess.check_output(["gh", "api", "graphql", "--paginate", "--slurp",
-                                   "-f", "query=" + query, "-f", "login=" + user])
+                                   "-f", "query=" + query, "-f", "login=" + user, "-f", "prs=is:pr is:public author:" + user])
+    pages = json.loads(raw)
+    stars = 0
     branches, colors = [], {}
-    for page in json.loads(raw):
+    for page in pages:
         for repo in page["data"]["user"]["repositories"]["nodes"]:
+            stars += repo["stargazerCount"]
             if repo["nameWithOwner"] == f"{user}/nexode-desktop":  # Retired Orbit prototype
                 continue
             if repo["defaultBranchRef"]:
                 branches.append((repo["nameWithOwner"], repo["defaultBranchRef"]["target"]["oid"]))
             for lang in repo["languages"]["nodes"]:
                 colors[lang["name"]] = lang["color"] or "#8b949e"
+    data = pages[0]["data"]
+    commits = data["user"]["contributionsCollection"]["totalCommitContributions"]
+    return stars, commits, data["search"]["issueCount"], languages(branches, colors)
+
+
+def languages(branches, colors):
     CACHE.mkdir(exist_ok=True)
     counts = Counter()
     with ThreadPoolExecutor(max_workers=4) as pool:
@@ -73,18 +83,3 @@ def languages(user):
         raise ValueError("No code counted")
     return [dict(name=name, lines=lines, color=colors.get(name, "#8b949e"))
             for name, lines in sorted(counts.items(), key=lambda item: (-item[1], item[0]))]
-
-
-def card(langs):
-    total = sum(lang["lines"] for lang in langs)
-    parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 145" width="400" height="145" font-family="system-ui,sans-serif">',
-             '<rect x=".5" y=".5" width="399" height="144" rx="12" fill="#11161e" stroke="#293342"/>',
-             '<text x="24" y="35" font-size="18" font-weight="600" fill="#b9abff">Top languages · lines of code</text>']
-    for i, lang in enumerate(langs[:6]):
-        x, y = 24 + 191 * (i % 2), 58 + 29 * (i // 2)
-        width = 161 * lang["lines"] / total
-        parts.append(f"""<g fill="#e2e8f0" font-size="12"><text x="{x}" y="{y}">{escape(lang['name'])}</text>
-<text x="{x+161}" y="{y}" text-anchor="end">{lang['lines']/total:.1%}</text>
-<rect x="{x}" y="{y+7}" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="{x}" y="{y+7}" width="{width:.2f}" height="5" rx="2" fill="{lang['color']}"/></g>""")
-    return "\n".join(parts + ["</svg>\n"])

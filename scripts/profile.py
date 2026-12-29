@@ -1,5 +1,6 @@
-"""Publish only public GitHub calendar data and language totals."""
-from lines import languages, card
+"""Publish public GitHub statistics and portfolio data."""
+from lines import public_stats
+from cards import activity_card, language_card
 from datetime import date
 from html.parser import HTMLParser
 import json
@@ -78,8 +79,9 @@ if __name__ == "__main__":
     with urlopen(request, timeout=20) as response:
         calendar.feed(response.read().decode())
     days = calendar.days()
-    langs = languages(USER)
+    stars, commits, prs, langs = public_stats(USER)
     profile = {"days": days, "code": langs}
-    Path("assets/github-languages.svg").write_text(card(langs))
+    Path("assets/github-activity.svg").write_text(activity_card(stars, commits, prs, days))
+    Path("assets/github-languages.svg").write_text(language_card(langs))
     Path("assets/contributions.svg").write_text(graph(days))
     Path("assets/profile.json").write_text(json.dumps(profile, separators=(",", ":")) + "\n")

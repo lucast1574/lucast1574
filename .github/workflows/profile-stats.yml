@@ -2,9 +2,7 @@ name: Refresh profile stats
 
 on:
   schedule:
-    - cron: "3,8,13,18,28,33,38,43,48,53,58 * * * *"
-    - cron: "23 0-9,11-23 * * *"
-    - cron: "23 10 * * *"
+    - cron: "3-58/5 * * * *"
   workflow_dispatch:
 
 concurrency:
@@ -16,20 +14,9 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-    env:
-      CARD_STYLE: disable_animations=true&card_width=400&border_radius=12&bg_color=11161e&border_color=293342&title_color=b9abff&text_color=e2e8f0
 
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
-
-      - name: Generate activity card
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '23 10 * * *'
-        uses: readme-tools/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
-        with:
-          card: stats
-          options: username=${{ github.repository_owner }}&custom_title=GitHub%20activity&hide=issues,contribs&hide_rank=true&number_format=long&${{ env.CARD_STYLE }}
-          path: assets/github-activity.svg
-          fail_on_error: true
 
       - uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
         with:
