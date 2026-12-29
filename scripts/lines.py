@@ -77,11 +77,11 @@ def languages(user):
 
 def card(langs):
     total = sum(lang["lines"] for lang in langs)
-    parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 165" width="400" height="165" font-family="system-ui,sans-serif">',
-             '<rect x=".5" y=".5" width="399" height="164" rx="12" fill="#11161e" stroke="#293342"/>',
-             '<text x="24" y="33" font-size="18" font-weight="600" fill="#c8fa73">Top languages · lines of code</text>']
+    parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 145" width="400" height="145" font-family="system-ui,sans-serif">',
+             '<rect x=".5" y=".5" width="399" height="144" rx="12" fill="#11161e" stroke="#293342"/>',
+             '<text x="24" y="35" font-size="18" font-weight="600" fill="#b9abff">Top languages · lines of code</text>']
     for i, lang in enumerate(langs[:6]):
-        x, y = 24 + 181 * (i % 2), 60 + 37 * (i // 2)
+        x, y = 24 + 191 * (i % 2), 58 + 29 * (i // 2)
         width = 161 * lang["lines"] / total
         parts.append(f"""<g fill="#e2e8f0" font-size="12"><text x="{x}" y="{y}">{escape(lang['name'])}</text>
 <text x="{x+161}" y="{y}" text-anchor="end">{lang['lines']/total:.1%}</text>

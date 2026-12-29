@@ -117,9 +117,5 @@ I'm a **passionate software developer** 🌟 with a strong enthusiasm for **cont
 <h2 align="center">GitHub stats</h2>
 
 <p align="center">
-  <img src="assets/github-activity.svg" alt="GitHub activity summary for Lucas Santillan">
-</p>
-
-<p align="center">
-  <img src="assets/github-languages.svg" alt="Most-used languages across Lucas Santillan’s public repositories">
+  <img width="47%" src="assets/github-activity.svg" alt="GitHub activity summary for Lucas Santillan">&emsp;<img width="47%" src="assets/github-languages.svg" alt="Most-used languages across Lucas Santillan’s public repositories">
 </p>

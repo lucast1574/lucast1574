@@ -1,28 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 165" width="400" height="165" font-family="system-ui,sans-serif">
-<rect x=".5" y=".5" width="399" height="164" rx="12" fill="#11161e" stroke="#293342"/>
-<text x="24" y="33" font-size="18" font-weight="600" fill="#c8fa73">Top languages · lines of code</text>
-<g fill="#e2e8f0" font-size="12"><text x="24" y="60">TypeScript</text>
-<text x="185" y="60" text-anchor="end">33.5%</text>
-<rect x="24" y="67" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="24" y="67" width="53.96" height="5" rx="2" fill="#3178c6"/></g>
-<g fill="#e2e8f0" font-size="12"><text x="205" y="60">JavaScript</text>
-<text x="366" y="60" text-anchor="end">17.5%</text>
-<rect x="205" y="67" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="205" y="67" width="28.23" height="5" rx="2" fill="#f1e05a"/></g>
-<g fill="#e2e8f0" font-size="12"><text x="24" y="97">Go</text>
-<text x="185" y="97" text-anchor="end">16.9%</text>
-<rect x="24" y="104" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="24" y="104" width="27.23" height="5" rx="2" fill="#00ADD8"/></g>
-<g fill="#e2e8f0" font-size="12"><text x="205" y="97">Dart</text>
-<text x="366" y="97" text-anchor="end">13.9%</text>
-<rect x="205" y="104" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="205" y="104" width="22.45" height="5" rx="2" fill="#00B4AB"/></g>
-<g fill="#e2e8f0" font-size="12"><text x="24" y="134">Python</text>
-<text x="185" y="134" text-anchor="end">8.2%</text>
-<rect x="24" y="141" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="24" y="141" width="13.23" height="5" rx="2" fill="#3572A5"/></g>
-<g fill="#e2e8f0" font-size="12"><text x="205" y="134">C#</text>
-<text x="366" y="134" text-anchor="end">4.7%</text>
-<rect x="205" y="141" width="161" height="5" rx="2" fill="#293342"/>
-<rect x="205" y="141" width="7.53" height="5" rx="2" fill="#7355dd"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 145" width="400" height="145" font-family="system-ui,sans-serif">
+<rect x=".5" y=".5" width="399" height="144" rx="12" fill="#11161e" stroke="#293342"/>
+<text x="24" y="35" font-size="18" font-weight="600" fill="#b9abff">Top languages · lines of code</text>
+<g fill="#e2e8f0" font-size="12"><text x="24" y="58">TypeScript</text>
+<text x="185" y="58" text-anchor="end">33.5%</text>
+<rect x="24" y="65" width="161" height="5" rx="2" fill="#293342"/>
+<rect x="24" y="65" width="53.96" height="5" rx="2" fill="#3178c6"/></g>
+<g fill="#e2e8f0" font-size="12"><text x="215" y="58">JavaScript</text>
+<text x="376" y="58" text-anchor="end">17.5%</text>
+<rect x="215" y="65" width="161" height="5" rx="2" fill="#293342"/>
+<rect x="215" y="65" width="28.23" height="5" rx="2" fill="#f1e05a"/></g>
+<g fill="#e2e8f0" font-size="12"><text x="24" y="87">Go</text>
+<text x="185" y="87" text-anchor="end">16.9%</text>
+<rect x="24" y="94" width="161" height="5" rx="2" fill="#293342"/>
+<rect x="24" y="94" width="27.23" height="5" rx="2" fill="#00ADD8"/></g>
+<g fill="#e2e8f0" font-size="12"><text x="215" y="87">Dart</text>
+<text x="376" y="87" text-anchor="end">13.9%</text>
+<rect x="215" y="94" width="161" height="5" rx="2" fill="#293342"/>
+<rect x="215" y="94" width="22.45" height="5" rx="2" fill="#00B4AB"/></g>
+<g fill="#e2e8f0" font-size="12"><text x="24" y="116">Python</text>
+<text x="185" y="116" text-anchor="end">8.2%</text>
+<rect x="24" y="123" width="161" height="5" rx="2" fill="#293342"/>
+<rect x="24" y="123" width="13.23" height="5" rx="2" fill="#3572A5"/></g>
+<g fill="#e2e8f0" font-size="12"><text x="215" y="116">C#</text>
+<text x="376" y="116" text-anchor="end">4.7%</text>
+<rect x="215" y="123" width="161" height="5" rx="2" fill="#293342"/>
+<rect x="215" y="123" width="7.53" height="5" rx="2" fill="#7355dd"/></g>
 </svg>
