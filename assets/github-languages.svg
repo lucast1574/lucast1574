@@ -3,34 +3,34 @@
 <rect x=".5" y=".5" width="399" height="219" rx="16" fill="#11161e" stroke="#293342"/>
 <text x="22" y="34" font-size="18" font-weight="650">Top languages</text>
 <g text-anchor="middle">
-<text x="100" y="126" font-size="22" font-weight="700">289,019</text>
+<text x="100" y="126" font-size="22" font-weight="700">289,033</text>
 <text x="100" y="146" font-size="12" fill="#b4bfce">lines of code</text></g>
 <circle cx="100" cy="126" r="66" fill="none" stroke="#303b4b" stroke-width="15"/>
-<circle cx="100" cy="126" r="66" fill="none" stroke="#3178c6" stroke-width="15" pathLength="100" stroke-dasharray="33.4110 100" stroke-dashoffset="0.0000" transform="rotate(-90 100 126)"/>
+<circle cx="100" cy="126" r="66" fill="none" stroke="#3178c6" stroke-width="15" pathLength="100" stroke-dasharray="33.4142 100" stroke-dashoffset="0.0000" transform="rotate(-90 100 126)"/>
 <circle cx="203" cy="57" r="4.5" fill="#3178c6"/>
 <text x="216" y="62" font-size="14">TypeScript</text>
 <text x="378" y="62" font-size="14" text-anchor="end" fill="#c6cfdb">33.4%</text>
-<circle cx="100" cy="126" r="66" fill="none" stroke="#f1e05a" stroke-width="15" pathLength="100" stroke-dasharray="17.5732 100" stroke-dashoffset="-33.4110" transform="rotate(-90 100 126)"/>
+<circle cx="100" cy="126" r="66" fill="none" stroke="#f1e05a" stroke-width="15" pathLength="100" stroke-dasharray="17.5724 100" stroke-dashoffset="-33.4142" transform="rotate(-90 100 126)"/>
 <circle cx="203" cy="80" r="4.5" fill="#f1e05a"/>
 <text x="216" y="85" font-size="14">JavaScript</text>
 <text x="378" y="85" font-size="14" text-anchor="end" fill="#c6cfdb">17.6%</text>
-<circle cx="100" cy="126" r="66" fill="none" stroke="#00ADD8" stroke-width="15" pathLength="100" stroke-dasharray="16.9010 100" stroke-dashoffset="-50.9842" transform="rotate(-90 100 126)"/>
+<circle cx="100" cy="126" r="66" fill="none" stroke="#00ADD8" stroke-width="15" pathLength="100" stroke-dasharray="16.9001 100" stroke-dashoffset="-50.9866" transform="rotate(-90 100 126)"/>
 <circle cx="203" cy="103" r="4.5" fill="#00ADD8"/>
 <text x="216" y="108" font-size="14">Go</text>
 <text x="378" y="108" font-size="14" text-anchor="end" fill="#c6cfdb">16.9%</text>
-<circle cx="100" cy="126" r="66" fill="none" stroke="#00B4AB" stroke-width="15" pathLength="100" stroke-dasharray="14.0164 100" stroke-dashoffset="-67.8852" transform="rotate(-90 100 126)"/>
+<circle cx="100" cy="126" r="66" fill="none" stroke="#00B4AB" stroke-width="15" pathLength="100" stroke-dasharray="14.0157 100" stroke-dashoffset="-67.8867" transform="rotate(-90 100 126)"/>
 <circle cx="203" cy="126" r="4.5" fill="#00B4AB"/>
 <text x="216" y="131" font-size="14">Dart</text>
 <text x="378" y="131" font-size="14" text-anchor="end" fill="#c6cfdb">14.0%</text>
-<circle cx="100" cy="126" r="66" fill="none" stroke="#3572A5" stroke-width="15" pathLength="100" stroke-dasharray="8.1943 100" stroke-dashoffset="-81.9015" transform="rotate(-90 100 126)"/>
+<circle cx="100" cy="126" r="66" fill="none" stroke="#3572A5" stroke-width="15" pathLength="100" stroke-dasharray="8.1939 100" stroke-dashoffset="-81.9024" transform="rotate(-90 100 126)"/>
 <circle cx="203" cy="149" r="4.5" fill="#3572A5"/>
 <text x="216" y="154" font-size="14">Python</text>
 <text x="378" y="154" font-size="14" text-anchor="end" fill="#c6cfdb">8.2%</text>
-<circle cx="100" cy="126" r="66" fill="none" stroke="#7355dd" stroke-width="15" pathLength="100" stroke-dasharray="4.6571 100" stroke-dashoffset="-90.0958" transform="rotate(-90 100 126)"/>
+<circle cx="100" cy="126" r="66" fill="none" stroke="#7355dd" stroke-width="15" pathLength="100" stroke-dasharray="4.6569 100" stroke-dashoffset="-90.0963" transform="rotate(-90 100 126)"/>
 <circle cx="203" cy="172" r="4.5" fill="#7355dd"/>
 <text x="216" y="177" font-size="14">C#</text>
 <text x="378" y="177" font-size="14" text-anchor="end" fill="#c6cfdb">4.7%</text>
-<circle cx="100" cy="126" r="66" fill="none" stroke="#78869a" stroke-width="15" pathLength="100" stroke-dasharray="5.2471 100" stroke-dashoffset="-94.7529" transform="rotate(-90 100 126)"/>
+<circle cx="100" cy="126" r="66" fill="none" stroke="#78869a" stroke-width="15" pathLength="100" stroke-dasharray="5.2468 100" stroke-dashoffset="-94.7532" transform="rotate(-90 100 126)"/>
 <circle cx="203" cy="195" r="4.5" fill="#78869a"/>
 <text x="216" y="200" font-size="14">Other</text>
 <text x="378" y="200" font-size="14" text-anchor="end" fill="#c6cfdb">5.2%</text>
