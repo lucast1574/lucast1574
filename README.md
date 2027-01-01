@@ -33,9 +33,8 @@ I'm always excited to dive into **new technologies** and frameworks, eager to bu
 
 <p align="center">
   <img src="assets/about/github.svg" width="150" alt="GitHub Star">
-  <img src="assets/about/msp.svg" width="150" alt="MSP Founder">
-  <img src="assets/about/youtube.svg" width="150" alt="YouTube 5k+ followers">
-  <img src="assets/about/developer.svg" width="150" alt="Full Stack Developer">
+  <a href="https://www.youtube.com/@lucast5740"><img src="assets/about/youtube.svg" width="150" alt="YouTube 5k+ followers"></a>
+  <a href="https://lucas.santillan.pro"><img src="assets/about/developer.svg" width="150" alt="Full Stack Developer"></a>
   <img src="assets/about/apec.svg" width="150" alt="APEC Hackathon Regional Winner">
 </p>
 
