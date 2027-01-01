@@ -1,6 +1,12 @@
 <h1 align="center">Lucas Santillan</h1>
 
 <p align="center">
+  <a href="https://santillan.pro">
+    <img src="https://raw.githubusercontent.com/lucast1574/lucast1574/refs/heads/main/assets/santillan.svg" width="100%" alt="Santillan — Custom software for your business · santillan.pro">
+  </a>
+</p>
+
+<p align="center">
   <a href="https://lucas.santillan.pro" title="Open interactive CV (Ctrl or Cmd + click for a new tab)">
     <img src="https://raw.githubusercontent.com/lucast1574/lucast1574/refs/heads/main/assets/portfolio.svg" width="100%" alt="Open my interactive CV — Lucas Santillan — lucas.santillan.pro">
   </a>
