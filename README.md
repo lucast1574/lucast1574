@@ -42,25 +42,20 @@ I'm always excited to dive into **new technologies** and frameworks, eager to bu
 
 <p align="center">
   <img src="assets/stack/web.svg" width="396" alt="Web · Svelte, TypeScript, React, Next.js, Tailwind">
-  <img src="assets/stack/backend.svg" width="396" alt="Backend &amp; Systems · Python, Django, Go, Rust, Node.js">
+  <img src="assets/stack/backend-systems.svg" width="396" alt="Backend &amp; Systems · Python, Django, Go, Rust, Node.js">
   <img src="assets/stack/mobile.svg" width="396" alt="Mobile · Flutter, Dart, React Native">
   <img src="assets/stack/infra.svg" width="396" alt="Infrastructure &amp; Data · Docker, PostgreSQL, MongoDB, Git">
   <img src="assets/stack/devops.svg" width="396" alt="DevOps · Firebase, Supabase, AWS, Azure, Google Cloud">
 </p>
 
-<!-- Connect with me -->
-
-<p align="center">
-  <a href="https://discord.gg/AdJertqcYK">
-    <img src="assets/discord.svg" width="100%" alt="Join my coding community on Discord — build, learn, and share">
-  </a>
-</p>
-
 ## Connect With Me
 
 <p align="center">
-  <a href="mailto:lucas@santillan.pro"><img width="360" src="assets/email.svg" alt="Email Lucas at lucas@santillan.pro"></a>
-  <a href="https://www.linkedin.com/in/lucassantillana/"><img width="360" src="assets/linkedin.svg" alt="LinkedIn · lucassantillana"></a>
+  <a href="mailto:lucas@santillan.pro"><img width="380" src="assets/contact/email.svg" alt="Email · lucas@santillan.pro"></a>
+  <a href="https://wa.me/51925431535"><img width="380" src="assets/contact/whatsapp.svg" alt="WhatsApp · +51 925 431 535"></a>
+  <br>
+  <a href="https://www.linkedin.com/in/lucassantillana/"><img width="380" src="assets/contact/linkedin.svg" alt="LinkedIn · lucassantillana"></a>
+  <a href="https://discord.gg/AdJertqcYK"><img width="380" src="assets/contact/discord.svg" alt="Discord · Join my coding community"></a>
 </p>
 
 ## GitHub stats

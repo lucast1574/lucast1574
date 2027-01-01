@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 104" font-family="Arial,sans-serif">
+<title>Email · lucas@santillan.pro</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+  .mark,.arrow {animation:point 8s ease-in-out 0.00s infinite}
+  .mark {transform-box:fill-box;transform-origin:center;animation-name:tilt}
+  @keyframes point {0%,18%,100% {transform:translate(0,0)} 9% {transform:translate(5px,-5px)}}
+  @keyframes tilt {
+    0%,18%,100% {transform:rotate(0) translateY(0)}
+    6% {transform:rotate(-7deg) translateY(-3px)}
+    12% {transform:rotate(5deg) translateY(-2px)}
+  }
+}
+</style>
+<rect x="8" y="8" width="364" height="88" rx="14" fill="#0c1724" stroke="#213145"/>
+<g transform="translate(8 4)">
+<g class="mark">
+<g transform="translate(4 2)"><rect x="20" y="30" width="44" height="32" rx="6" fill="#77f3ce"/>
+<path d="M21 33l21 16 21-16M21 60l14-16M63 60L49 44" fill="none" stroke="#0c1724" stroke-width="2.5"/></g>
+</g>
+</g>
+<text x="94" y="46" fill="#f4f9ff" font-size="19" font-weight="600">Email</text>
+<text x="94" y="70" fill="#77f3ce" font-size="16">lucas@santillan.pro</text>
+<path class="arrow" d="M320 60l16-16m-16 0h16v16" stroke="#77f3ce" stroke-width="2" fill="none"/>
+</svg>

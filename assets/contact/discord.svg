@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 104" font-family="Arial,sans-serif">
+<title>Discord · Join the server</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+  .mark,.arrow {animation:point 8s ease-in-out 4.95s infinite}
+  .mark {transform-box:fill-box;transform-origin:center;animation-name:tilt}
+  @keyframes point {0%,18%,100% {transform:translate(0,0)} 9% {transform:translate(5px,-5px)}}
+  @keyframes tilt {
+    0%,18%,100% {transform:rotate(0) translateY(0)}
+    6% {transform:rotate(-7deg) translateY(-3px)}
+    12% {transform:rotate(5deg) translateY(-2px)}
+  }
+}
+</style>
+<rect x="8" y="8" width="364" height="88" rx="14" fill="#151936" stroke="#414d99"/>
+<g transform="translate(8 4)">
+<g class="mark">
+<g transform="translate(10.5 11.5) scale(.49)">  <rect x="28" y="31" width="88" height="88" rx="24" fill="#5865f2"/>
+  <g transform="translate(45 55) scale(2.25)" fill="#fff"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.445.864-.608 1.249a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.249.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.127c.126-.094.252-.192.373-.291a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.121.099.247.198.374.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.04.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.548-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.158-1.085-2.158-2.419 0-1.333.956-2.419 2.158-2.419 1.211 0 2.177 1.095 2.158 2.419 0 1.334-.956 2.42-2.158 2.42zm7.975 0c-1.183 0-2.158-1.085-2.158-2.419 0-1.333.956-2.419 2.158-2.419 1.211 0 2.177 1.095 2.158 2.419 0 1.334-.947 2.42-2.158 2.42z"/></g></g>
+</g>
+</g>
+<text x="94" y="46" fill="#f4f9ff" font-size="19" font-weight="600">Discord</text>
+<text x="94" y="70" fill="#b3baff" font-size="16">Join the server</text>
+<path class="arrow" d="M320 60l16-16m-16 0h16v16" stroke="#b3baff" stroke-width="2" fill="none"/>
+</svg>
