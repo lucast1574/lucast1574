@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 92">
+  <rect x="4" y="2" width="136" height="88" rx="12" fill="#081422"/>
+  <g transform="translate(52 12) scale(1.25)">
+  <rect width="32" height="32" rx="8" fill="#ffe49a"/>
+  <path transform="translate(4 4)" d="M4 4v16h17M9 15v-4M14 15V5M19 15V8" fill="none" stroke="#081422" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+  <text x="72" y="76" text-anchor="middle" fill="#f4f9ff" font-family="Arial,sans-serif" font-size="19">Stats</text>
+</svg>

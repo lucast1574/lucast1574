@@ -1,10 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="140" viewBox="0 0 840 140">
-<defs><linearGradient id="a"><stop stop-color="#ff6b35"/><stop offset=".5" stop-color="#9c83ff"/><stop offset="1" stop-color="#39c8df"/></linearGradient></defs>
-<rect x="1" y="1" width="838" height="138" rx="16" fill="#11161e" stroke="#293342"/>
-<path d="M28 1H812" stroke="url(#a)" stroke-width="2"/>
-<g fill="none" stroke="#253142" stroke-width="1"><path d="M32 105H160L185 80H250M590 60H650L680 30H808M650 110H710L738 82H808"/><circle cx="250" cy="80" r="4"/><circle cx="590" cy="60" r="4"/><circle cx="650" cy="110" r="4"/></g>
-<text x="420" y="37" text-anchor="middle" fill="#a99aff" font-family="monospace" font-size="10" letter-spacing="4">CODE / CREATE / SHIP</text>
-<text x="420" y="77" text-anchor="middle" fill="#f0f3f8" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="31">Development stack</text>
-<text x="420" y="105" text-anchor="middle" fill="#9ba9bc" font-family="Segoe UI,Arial,sans-serif" font-size="12">Web applications · Backend services · Mobile experiences</text>
-<rect x="385" y="123" width="70" height="2" rx="1" fill="url(#a)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" font-family="Arial,sans-serif">
+<title>Development stack</title><rect width="720" height="420" rx="16" fill="#081422"/>
+<g transform="translate(24 26)">
+  <rect width="48" height="48" rx="12" fill="#8bcaff"/>
+  <path d="M2 4h20v16H2zM2 9h20M6 6.5h1M10 6.5h1" transform="translate(9 9) scale(1.25)" stroke="#081422" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="72" y="18" font-size="22" font-weight="600" fill="#f4f9ff">Web</text>
+  <text x="72" y="46" font-size="21" fill="#c6d6e5">Svelte, TypeScript, React, Next.js, Tailwind CSS</text>
+</g>
+<g transform="translate(24 106)">
+  <rect width="48" height="48" rx="12" fill="#b7b2ff"/>
+  <path d="M3 5l7 7-7 7M13 19h8" transform="translate(9 9) scale(1.25)" stroke="#081422" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="72" y="18" font-size="22" font-weight="600" fill="#f4f9ff">Backend and systems</text>
+  <text x="72" y="46" font-size="21" fill="#c6d6e5">Python, Django, Go, Rust, Node.js</text>
+</g>
+<g transform="translate(24 186)">
+  <rect width="48" height="48" rx="12" fill="#ffbf91"/>
+  <path d="M7 2h10q2 0 2 2v16q0 2-2 2H7q-2 0-2-2V4q0-2 2-2M10 18h4" transform="translate(9 9) scale(1.25)" stroke="#081422" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="72" y="18" font-size="22" font-weight="600" fill="#f4f9ff">Mobile</text>
+  <text x="72" y="46" font-size="21" fill="#c6d6e5">Flutter, Dart, React Native</text>
+</g>
+<g transform="translate(24 266)">
+  <rect width="48" height="48" rx="12" fill="#77f3ce"/>
+  <path d="M3 7l9-5 9 5-9 5zM3 12l9 5 9-5M3 17l9 5 9-5" transform="translate(9 9) scale(1.25)" stroke="#081422" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="72" y="18" font-size="22" font-weight="600" fill="#f4f9ff">Infrastructure and data</text>
+  <text x="72" y="46" font-size="21" fill="#c6d6e5">Docker, PostgreSQL, MongoDB, Git</text>
+</g>
+<g transform="translate(24 346)">
+  <rect width="48" height="48" rx="12" fill="#ffe49a"/>
+  <path d="M7 19a5 5 0 0 1-1-10 7 7 0 0 1 13 2 4 4 0 0 1-1 8Z" transform="translate(9 9) scale(1.25)" stroke="#081422" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="72" y="18" font-size="22" font-weight="600" fill="#f4f9ff">DevOps</text>
+  <text x="72" y="46" font-size="21" fill="#c6d6e5">Firebase, Supabase, AWS, Azure, Google Cloud</text>
+</g>
 </svg>
