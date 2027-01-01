@@ -3,21 +3,35 @@
 <a href="https://lucas.santillan.pro"><img src="assets/portfolio.svg" width="100%" alt="Lucas Santillan — Interactive CV · lucas.santillan.pro"></a>
 
 <p align="center">
-  <a href="#projects"><img width="22%" src="assets/nav-projects.svg" alt="Projects"></a><a href="#skills"><img width="22%" src="assets/nav-skills.svg" alt="Skills"></a><a href="#contact"><img width="22%" src="assets/nav-contact.svg" alt="Contact"></a><a href="#stats"><img width="22%" src="assets/nav-stats.svg" alt="Stats"></a>
+  <a href="#projects">Projects</a> &nbsp; · &nbsp; <a href="#skills">Skills</a> &nbsp; · &nbsp; <a href="#contact">Contact</a> &nbsp; · &nbsp; <a href="#stats">Stats</a>
 </p>
 
-<img src="assets/contributions.svg" width="100%" alt="My GitHub contributions over the past year, with the Santillan owl flying across the calendar">
+<img src="assets/contributions.svg" width="100%" alt="The Santillan owl eats its way through my GitHub contributions over the past year">
 
-## <img src="assets/person.svg" width="26" align="absmiddle" alt=""> &nbsp;About me
+## About me
 
-I’m Lucas Santillan, a full-stack developer based in Lima, Peru. I founded **[Santillan](https://santillan.pro)**, a software company. I build web platforms and mobile apps and manage the Linux servers they run on.
+I'm a **passionate software developer** with a strong enthusiasm for **continuous learning** and exploration in the tech world.
+
+I'm always excited to dive into **new technologies** and frameworks, eager to build innovative solutions and grow as a developer.
+
+### My interests
+
+Web Development · Mobile Development · Machine Learning · Systems Programming
+
+### Milestones
+
+- <img src="assets/github.svg" width="18" alt="" align="absmiddle"> GitHub Star
+- MSP Founder
+- <img src="assets/youtube.svg" width="18" alt="" align="absmiddle"> YouTuber with 5k+ followers
+- Full Stack Developer
+- APEC Hackathon Regional Winner
 
 <a name="projects"></a>
 
 ### Selected projects
 
 <details>
-<summary><strong>Nexode · Deployments</strong></summary>
+<summary><img width="26" src="assets/nexode.png" alt="" align="absmiddle"> &nbsp;<strong>Nexode · Deployments</strong></summary>
 
 Manage deployments and AI agents from a web browser or phone.
 
@@ -26,7 +40,7 @@ Manage deployments and AI agents from a web browser or phone.
 </details>
 
 <details>
-<summary><strong>Harkai · Neighborhood alerts</strong></summary>
+<summary><img width="26" src="assets/harkai.png" alt="" align="absmiddle"> &nbsp;<strong>Harkai · Neighborhood alerts</strong></summary>
 
 Report an incident on the map and get alerts when something happens nearby.
 
@@ -35,7 +49,7 @@ Report an incident on the map and get alerts when something happens nearby.
 </details>
 
 <details>
-<summary><strong>Mapora · Maps and addresses</strong></summary>
+<summary><img width="26" src="assets/mapora.png" alt="" align="absmiddle"> &nbsp;<strong>Mapora · Maps and addresses</strong></summary>
 
 Search for an address and embed its location in an app.
 
@@ -43,53 +57,67 @@ Search for an address and embed its location in an app.
 
 </details>
 
-### My interests
-
-I spend most of my time on web and mobile development. When I explore a new tool, I like to build a small project with it, especially in machine learning and systems programming.
-
-### Milestones
-
-- Regional winner of the APEC Hackathon
-- GitHub Star
-- MSP founder
-- A YouTube community of 5,000+
-- Full-stack developer and founder of Santillan
-
 <a name="skills"></a>
 
-## <img src="assets/terminal.svg" width="26" align="absmiddle" alt=""> &nbsp;Skills
+## Skills
 
-**Languages** · TypeScript, JavaScript, Python, Go, C++, PHP, Java, Dart, HTML and CSS
+### Languages
 
-**Frameworks and runtimes** · Spring Boot, Django, Strapi, tRPC, Angular, Vue, React, Next.js, Node.js and Serverless
+<p align="center">
+  <img src="assets/languages.svg" width="396" alt="Go, C++, Python, PHP, Java">
+  <img src="assets/languages2.svg" width="396" alt="HTML, CSS3, TypeScript, JavaScript, Dart">
+</p>
 
-**Databases** · PostgreSQL, MySQL, SQL Server and MongoDB
+### Frameworks and runtimes
 
-**Design and video** · Photoshop, Premiere Pro, After Effects, Audition and Cinema 4D
+<p align="center">
+  <img src="assets/frameworks.svg" width="396" alt="Spring Boot, Django, Strapi, tRPC, Angular">
+  <img src="assets/frameworks2.svg" width="396" alt="Vue, React, Next.js, Node.js, Serverless">
+</p>
 
-**Documentation** · Notion
+### Databases, design and documentation
 
-**Other areas** · Blockchain, Web3, machine learning, Kubernetes, Docker and AWS
+<p align="center">
+  <img src="assets/data.svg" width="396" alt="MySQL, SQL Server, PostgreSQL, MongoDB">
+  <img src="assets/creative.svg" width="396" alt="Photoshop, Premiere Pro, After Effects, Audition, Notion">
+</p>
 
-## <img src="assets/layers.svg" width="26" align="absmiddle" alt=""> &nbsp;Development stack
+I also work with Cinema 4D, blockchain and Web3, machine learning, Kubernetes, Docker and AWS.
 
-<img src="assets/stack-header.svg" width="100%" alt="Web — Svelte, TypeScript, React, Next.js and Tailwind CSS. Backend and systems — Python, Django, Go, Rust and Node.js. Mobile — Flutter, Dart and React Native. Infrastructure and data — Docker, PostgreSQL, MongoDB and Git. DevOps — Firebase, Supabase, AWS, Azure and Google Cloud.">
+## Development stack
 
-## <img src="assets/chat.svg" width="26" align="absmiddle" alt=""> &nbsp;Community
+<p align="center">
+  <img src="assets/web.svg" width="396" alt="Web — Svelte, TypeScript, React, Next.js, Tailwind CSS">
+  <img src="assets/backend.svg" width="396" alt="Backend and systems — Python, Django, Go, Rust, Node.js">
+</p>
 
-<a href="https://discord.gg/AdJertqcYK"><img src="assets/discord.svg" width="100%" alt="Join my coding community on Discord to share projects and ask questions"></a>
+<p align="center">
+  <img src="assets/mobile.svg" width="396" alt="Mobile — Flutter, Dart, React Native">
+  <img src="assets/infra.svg" width="396" alt="Infrastructure and data — Docker, PostgreSQL, MongoDB, Git">
+</p>
+
+<p align="center"><img src="assets/devops.svg" width="484" alt="DevOps — Firebase, Supabase, AWS, Azure, Google Cloud, Kubernetes"></p>
 
 <a name="contact"></a>
 
-## <img src="assets/send.svg" width="26" align="absmiddle" alt=""> &nbsp;Connect with me
+## Community
 
-Have a question about my stack or a project in mind?
+<p align="center">
+  <a href="https://discord.gg/AdJertqcYK"><img width="320" src="assets/discord.svg" alt="Join my coding community on Discord"></a>
+</p>
 
-[**lucasraulsa@outlook.com**](mailto:lucasraulsa@outlook.com) · [**LinkedIn**](https://www.linkedin.com/in/lucassantillana/)
+## Connect with me
+
+<p align="center">Ask me about <strong>any technology you find here</strong>.</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/lucassantillana/"><img width="320" src="assets/linkedin.svg" alt="LinkedIn · lucassantillana"></a>
+  <a href="mailto:lucasraulsa@outlook.com"><img width="320" src="assets/outlook.svg" alt="Email · lucasraulsa@outlook.com"></a>
+</p>
 
 <a name="stats"></a>
 
-## <img src="assets/stats.svg" width="26" align="absmiddle" alt=""> &nbsp;GitHub stats
+## GitHub stats
 
 <p align="center">
   <img width="408" src="assets/github-activity.svg" alt="GitHub stars, commits, pull requests and weekly contributions">

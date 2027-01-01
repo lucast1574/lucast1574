@@ -42,33 +42,43 @@ class Calendar(HTMLParser):
         return days
 
 
-def arcade(width):
-    """Run a Santillan owl across the calendar, returning along the middle row."""
-    left, right = 30, width - 33
-    route = [f"M{left} 64"]
-    for index, row in enumerate([0, 1, 2, 3, 4, 5, 6, 3]):
-        route.append(f"V{64 + row * 16} H{right if index % 2 == 0 else left}")
+STEP_MS = 84
+
+
+def arcade(columns):
+    """Follow the cells in alternating directions, then fade out for the reset."""
+    route = ["M30.5 64.5"]
+    for row in range(7):
+        end = columns - 1 if row % 2 == 0 else 0
+        route.append(f"V{64.5 + row * 16} H{30.5 + end * 16}")
+    duration = (columns * 7 - 1) * STEP_MS
     return f"""
 <style>
 .runner {{display:none}}
 @media (prefers-reduced-motion: no-preference) {{
   .runner {{
     display:inline;
-    offset-path:path('{" ".join(route)} Z');
+    offset-path:path('{" ".join(route)}');
     offset-rotate:0deg;
-    animation:travel 40s linear infinite;
+    animation:travel {duration}ms linear infinite;
   }}
-  #star {{animation-delay:-.24s}}
-  #wings {{animation:flap .32s ease-in-out infinite alternate}}
-  @keyframes travel {{to {{offset-distance:100%}}}}
+  #weeks rect {{
+    transform-box:fill-box;
+    transform-origin:center;
+    animation:eat {duration}ms linear var(--hit) infinite;
+  }}
+  #wings {{animation:flap .25s ease-in-out infinite alternate}}
+  @keyframes travel {{
+    0%,99% {{opacity:1}}
+    100% {{offset-distance:100%;opacity:0}}
+  }}
+  @keyframes eat {{
+    0%,16%,100% {{transform:scale(1)}}
+    .24%,14% {{transform:scale(0)}}
+  }}
   @keyframes flap {{to {{transform:scaleY(-.75)}}}}
 }}
 </style>
-<g class="runner" id="star">
-  <path fill="#ffd66b" stroke="#101820" stroke-width="2"
-    d="M0 -10L3 -3L10 0L3 3L0 10L-3 3L-10 0L-3 -3Z"/>
-  <path fill="#fffbd2" d="M0 -4L2 0L0 4L-2 0Z"/>
-</g>
 <g class="runner">
   <path id="wings" d="M-8 4Q-18 5-21-9Q-10-8-8-3M8 4Q18 5 21-9Q10-8 8-3" fill="#77f3ce" stroke="#081422"/>
   <g transform="translate(-14 -14) scale(.28)" fill="#77f3ce">
@@ -83,11 +93,13 @@ def graph(days):
     colors = ["#192937", "#164440", "#197b70", "#32b89e", "#77f3ce"]
     cells = []
     offset = (date.fromisoformat(days[0][0]).weekday() + 1) % 7
+    columns = (offset + len(days) + 6) // 7
     for i, (day, level, count) in enumerate(days, offset):
         col, row = divmod(i, 7)
         x, y = 24 + 16 * col, 58 + 16 * row
-        cells.append(f'<rect x="{x}" y="{y}" width="13" height="13" rx="3" fill="{colors[level]}"><title>{day} · {count}</title></rect>')
-    width = 48 + ((offset + len(days) + 6) // 7) * 16
+        step = row * columns + (col if row % 2 == 0 else columns - 1 - col)
+        cells.append(f'<rect style="--hit:{step * STEP_MS}ms" x="{x}" y="{y}" width="13" height="13" rx="3" fill="{colors[level]}"><title>{day} · {count}</title></rect>')
+    width = 48 + columns * 16
     total = sum(day[2] for day in days)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 194" role="img">
 <title>{USER} · {total:,} contributions · {days[0][0]} – {days[-1][0]}</title>
@@ -97,7 +109,7 @@ def graph(days):
 <text x="{width-24}" y="35" text-anchor="end" fill="#c6d6e5">{days[0][0]} – {days[-1][0]}</text>
 </g>
 <g id="weeks">{chr(10).join(cells)}</g>
-{arcade(width)}
+{arcade(columns)}
 </svg>
 """
 
