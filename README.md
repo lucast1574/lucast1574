@@ -2,11 +2,11 @@
 
 <p align="center">
   <a href="https://lucas.santillan.pro" title="Open interactive CV (Ctrl or Cmd + click for a new tab)">
-    <img src="assets/portfolio.svg" width="100%" alt="Open my interactive CV — Lucas Santillan — lucas.santillan.pro">
+    <img src="https://raw.githubusercontent.com/lucast1574/lucast1574/refs/heads/main/assets/portfolio.svg" width="100%" alt="Open my interactive CV — Lucas Santillan — lucas.santillan.pro">
   </a>
 </p>
 
-<img src="assets/contributions.svg" width="100%" alt="Daily GitHub contributions by lucast1574 over the past year">
+<img src="https://raw.githubusercontent.com/lucast1574/lucast1574/refs/heads/main/assets/contributions.svg" width="100%" alt="Daily GitHub contributions by lucast1574 over the past year">
 
 #
 
