@@ -1,125 +1,121 @@
-<a href="https://santillan.pro"><img src="assets/santillan.svg" width="100%" alt="Santillan — Custom software for your business · santillan.pro"></a>
-
-<a href="https://lucas.santillan.pro"><img src="assets/portfolio.svg" width="100%" alt="Lucas Santillan — Interactive CV · lucas.santillan.pro"></a>
+<h1 align="center">Lucas Santillan</h1>
 
 <p align="center">
-  <a href="#projects">Projects</a> &nbsp; · &nbsp; <a href="#skills">Skills</a> &nbsp; · &nbsp; <a href="#contact">Contact</a> &nbsp; · &nbsp; <a href="#stats">Stats</a>
+  <a href="https://lucas.santillan.pro">
+    <img src="assets/portfolio.svg" width="100%" alt="Explore my portfolio — Lucas Santillan — lucas.santillan.pro">
+  </a>
 </p>
 
-<img src="assets/contributions.svg" width="100%" alt="The Santillan owl eats its way through my GitHub contributions over the past year">
+<img src="assets/contributions.svg" width="100%" alt="Daily GitHub contributions by lucast1574 over the past year">
 
-## About me
+#
 
-I'm a **passionate software developer** with a strong enthusiasm for **continuous learning** and exploration in the tech world.
+## 👋 About Me!
 
-I'm always excited to dive into **new technologies** and frameworks, eager to build innovative solutions and grow as a developer.
+I'm a **passionate software developer** 🌟 with a strong enthusiasm for **continuous learning** 📚 and exploration in the tech world 💻.
 
-### My interests
+### 🌐 My Interests
+- **Web Development** 🌍
+- **Mobile Development** 📲
+- **Machine Learning** 🤖  
+- **Systems Programming** 🛠️  
 
-Web Development · Mobile Development · Machine Learning · Systems Programming
 
-### Milestones
+🚀 I'm always excited to dive into **new technologies** and frameworks, eager to build innovative solutions and grow as a developer. 💡
 
-- <img src="assets/github.svg" width="18" alt="" align="absmiddle"> GitHub Star
-- MSP Founder
-- <img src="assets/youtube.svg" width="18" alt="" align="absmiddle"> YouTuber with 5k+ followers
-- Full Stack Developer
-- APEC Hackathon Regional Winner
 
-<a name="projects"></a>
 
-### Selected projects
+## 🤓☝️ Milestones
 
-<details>
-<summary><img width="26" src="assets/nexode.png" alt="" align="absmiddle"> &nbsp;<strong>Nexode · Deployments</strong></summary>
+- ⭐ Github Star ⭐
+- 🧊 MSP Founder
+- ▶️ Youtuber +5k Followers
+- </> Full Stack Developer
+- 👾 APEC Hackathon Regional Winner
 
-Manage deployments and AI agents from a web browser or phone.
+#
 
-<a href="https://santillan.pro/proyectos/nexode/"><img src="assets/nexode.webp" width="100%" alt="View the Nexode project on Santillan"></a>
+<!--Intro start-->
+## 🔧 Skills
 
-</details>
+- **Documentation:** Notion
+- **Frameworks:** Spring Boot, Django, Strapi, Trcp, Angular, Vue, React, Next.js, Node.js, Serverless
+- **Databases:** MySQL, SQLServer, PostgreSQL, MongoDB,
+- **Languages:** Go, C++, Python, PHP, Java, HTML, CSS3, TypeScript, JavaScript, Dart
+- **Design:** Photoshop, Premiere Pro, After Effects, Audition, Cinema4D
+- **Others:** Blockchain y Web3, Machine Learning, Kubernetes, Docker, AWS
 
-<details>
-<summary><img width="26" src="assets/harkai.png" alt="" align="absmiddle"> &nbsp;<strong>Harkai · Neighborhood alerts</strong></summary>
+- 💬 Ask me about **any technology you find here**
 
-Report an incident on the map and get alerts when something happens nearby.
+- 📫 Feel free to reach me out **lucasraulsa@outlook.com**
 
-<a href="https://santillan.pro/proyectos/harkai/"><img src="assets/harkai.webp" width="100%" alt="View the Harkai project on Santillan"></a>
+- 🏠 Don't hesitate to drop me a **👋** on LinkedIn –  [lucassantillana](https://www.linkedin.com/in/lucassantillana/) my username!
+<!--Intro end-->
 
-</details>
+<p align="center"><img src="assets/stack-header.svg" width="100%" alt="Development stack — Web applications, backend services, and mobile experiences"></p>
 
-<details>
-<summary><img width="26" src="assets/mapora.png" alt="" align="absmiddle"> &nbsp;<strong>Mapora · Maps and addresses</strong></summary>
+<table align="center">
+  <tr>
+    <td width="420" align="center" valign="top">
+      <p><sub>01 / INTERFACES</sub></p><h3>Web</h3>
+      <p><img src="https://skillicons.dev/icons?i=svelte,ts,react,nextjs,tailwind&amp;theme=dark" height="40" alt="Svelte, TypeScript, React, Next.js, Tailwind CSS"></p>
+      <p><sub>Svelte · TypeScript · React<br>Next.js · Tailwind CSS</sub></p>
+    </td>
+    <td width="420" align="center" valign="top">
+      <p><sub>02 / SERVICES</sub></p><h3>Backend &amp; Systems</h3>
+      <p><img src="https://skillicons.dev/icons?i=py,django,go,rust,nodejs&amp;theme=dark" height="40" alt="Python, Django, Go, Rust, Node.js"></p>
+      <p><sub>Python · Django · Go<br>Rust · Node.js</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="420" align="center" valign="top">
+      <p><sub>03 / APPLICATIONS</sub></p><h3>Mobile</h3>
+      <p><img src="https://skillicons.dev/icons?i=flutter,dart,react&amp;theme=dark" height="40" alt="Flutter, Dart, React Native"></p>
+      <p><sub>Flutter · Dart · React Native<br>Cross-platform development</sub></p>
+    </td>
+    <td width="420" align="center" valign="top">
+      <p><sub>04 / FOUNDATIONS</sub></p><h3>Infrastructure &amp; Data</h3>
+      <p><img src="https://skillicons.dev/icons?i=docker,postgres,mongodb,git&amp;theme=dark" height="40" alt="Docker, PostgreSQL, MongoDB, Git"></p>
+      <p><sub>Docker · PostgreSQL · MongoDB · Git<br>Containers · Databases · Version control</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <p><sub>05 / CLOUD &amp; OPERATIONS</sub></p><h3>DevOps</h3>
+      <p><img src="https://skillicons.dev/icons?i=firebase,supabase,aws,azure,gcp&amp;theme=dark" height="40" alt="Firebase, Supabase, AWS, Azure, Google Cloud"></p>
+      <p><sub>Firebase · Supabase · AWS · Azure · Google Cloud<br>Cloud services · Deployment · Operations</sub></p>
+    </td>
+  </tr>
+</table>
 
-Search for an address and embed its location in an app.
+<br>
+<br>
 
-<a href="https://santillan.pro/proyectos/mapora/"><img src="assets/mapora.webp" width="100%" alt="View the Mapora project on Santillan"></a>
-
-</details>
-
-<a name="skills"></a>
-
-## Skills
-
-### Languages
+<!-- Connect with me -->
 
 <p align="center">
-  <img src="assets/languages.svg" width="396" alt="Go, C++, Python, PHP, Java">
-  <img src="assets/languages2.svg" width="396" alt="HTML, CSS3, TypeScript, JavaScript, Dart">
+  <a href="https://discord.gg/AdJertqcYK">
+    <img src="assets/discord.svg" width="100%" alt="Join my coding community on Discord — build, learn, and share">
+  </a>
 </p>
 
-### Frameworks and runtimes
 
+<!--h2 without bottom border-->
+<div id="user-content-toc">
+  <ul align="center">
+    <summary><h2 style="display: inline-block"> 📫 Connect With Me🤝</h2></summary>
+  </ul>
+</div>
+
+<!--icons and links-->
 <p align="center">
-  <img src="assets/frameworks.svg" width="396" alt="Spring Boot, Django, Strapi, tRPC, Angular">
-  <img src="assets/frameworks2.svg" width="396" alt="Vue, React, Next.js, Node.js, Serverless">
+<a href="https://www.linkedin.com/in/lucassantillana/" target="_blank">
+<img align="center" src="https://user-images.githubusercontent.com/88904952/234979284-68c11d7f-1acc-4f0c-ac78-044e1037d7b0.png" alt="linkedin" height="50" width="50" />
+</a>
 </p>
 
-### Databases, design and documentation
+<h2 align="center">GitHub stats</h2>
 
 <p align="center">
-  <img src="assets/data.svg" width="396" alt="MySQL, SQL Server, PostgreSQL, MongoDB">
-  <img src="assets/creative.svg" width="396" alt="Photoshop, Premiere Pro, After Effects, Audition, Notion">
-</p>
-
-I also work with Cinema 4D, blockchain and Web3, machine learning, Kubernetes, Docker and AWS.
-
-## Development stack
-
-<p align="center">
-  <img src="assets/web.svg" width="396" alt="Web — Svelte, TypeScript, React, Next.js, Tailwind CSS">
-  <img src="assets/backend.svg" width="396" alt="Backend and systems — Python, Django, Go, Rust, Node.js">
-</p>
-
-<p align="center">
-  <img src="assets/mobile.svg" width="396" alt="Mobile — Flutter, Dart, React Native">
-  <img src="assets/infra.svg" width="396" alt="Infrastructure and data — Docker, PostgreSQL, MongoDB, Git">
-</p>
-
-<p align="center"><img src="assets/devops.svg" width="484" alt="DevOps — Firebase, Supabase, AWS, Azure, Google Cloud, Kubernetes"></p>
-
-<a name="contact"></a>
-
-## Community
-
-<p align="center">
-  <a href="https://discord.gg/AdJertqcYK"><img width="320" src="assets/discord.svg" alt="Join my coding community on Discord"></a>
-</p>
-
-## Connect with me
-
-<p align="center">Ask me about <strong>any technology you find here</strong>.</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/lucassantillana/"><img width="320" src="assets/linkedin.svg" alt="LinkedIn · lucassantillana"></a>
-  <a href="mailto:lucasraulsa@outlook.com"><img width="320" src="assets/outlook.svg" alt="Email · lucasraulsa@outlook.com"></a>
-</p>
-
-<a name="stats"></a>
-
-## GitHub stats
-
-<p align="center">
-  <img width="408" src="assets/github-activity.svg" alt="GitHub stars, commits, pull requests and weekly contributions">
-  <img width="408" src="assets/github-languages.svg" alt="Most-used languages by lines of code in my public repositories">
+  <img width="47%" src="assets/github-activity.svg" alt="GitHub activity summary for Lucas Santillan">&emsp;<img width="47%" src="assets/github-languages.svg" alt="Most-used languages across Lucas Santillan’s public repositories">
 </p>
