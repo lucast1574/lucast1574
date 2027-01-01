@@ -42,57 +42,55 @@ class Calendar(HTMLParser):
         return days
 
 
-STEP_MS = 168
+STEP_MS = 336
 
 
-def arcade(columns):
-    """Follow the cells in alternating directions, then fade out for the reset."""
-    route = ["M30.5 64.5"]
+def pacman(columns):
+    """Move one cell per bite, following the same zigzag as the calendar."""
+    path = ["M30.5 64.5"]
     for row in range(7):
         end = columns - 1 if row % 2 == 0 else 0
-        route.append(f"V{64.5 + row * 16} H{30.5 + end * 16}")
+        path.append(f"V{64.5 + row * 16} H{30.5 + end * 16}")
     duration = (columns * 7 - 1) * STEP_MS
     return f"""
 <style>
-.runner {{display:none}}
+#pacman {{display:none}}
 @media (prefers-reduced-motion: no-preference) {{
-  .runner {{
+  #pacman {{
     display:inline;
-    offset-path:path('{" ".join(route)}');
+    offset-path:path('{" ".join(path)}');
     offset-rotate:auto;
     animation:travel {duration}ms linear infinite;
   }}
+  #pacman .jaw {{animation:bite {STEP_MS}ms ease-in-out infinite}}
   #weeks rect {{
     transform-box:fill-box;
     transform-origin:center;
     animation:eat {duration}ms linear var(--hit) infinite;
   }}
-  #jaw {{animation:bite {STEP_MS}ms ease-in-out infinite}}
   @keyframes travel {{
-    0%,99% {{opacity:1}}
+    0%,99.7% {{opacity:1}}
     100% {{offset-distance:100%;opacity:0}}
+  }}
+  @keyframes bite {{
+    0%,100% {{transform:rotate(0deg)}}
+    50% {{transform:rotate(-26.565deg)}}
   }}
   @keyframes eat {{
     0%,16%,100% {{transform:scale(1)}}
-    .24%,14% {{transform:scale(0)}}
+    .12%,14% {{transform:scale(0)}}
   }}
-  @keyframes bite {{50% {{transform:translateY(-5px)}}}}
 }}
 </style>
-<g class="runner">
-  <g stroke="#080c12" stroke-width="1.5" stroke-linejoin="round">
-    <path fill="#c8fa73" d="M-10 7V-8H-6V-11H7V-8H11V0H-3V7Z"/>
-    <path fill="#080c12" d="M-5-7H8V-3H-5Z"/>
-    <path stroke="#fff" stroke-width="3" d="M3-5H6"/>
-    <path stroke="#c8fa73" d="M-7-8V-14H-3"/>
-    <path fill="#ffc477" d="M-12-5H-16V2H-12Z"/>
-    <path id="jaw" fill="#c8fa73" d="M-7 6H4V3H8V6H11V10H-7Z"/>
-  </g>
+<g id="pacman" fill="#ffcc00">
+  <path d="M0 -12A12 12 0 0 0 0 12Z"/>
+  <path class="jaw" d="M-12 0a12 12 0 0 1 24 0Z"/>
+  <g transform="scale(1 -1)"><path class="jaw" d="M-12 0a12 12 0 0 1 24 0Z"/></g>
 </g>"""
 
 
 def graph(days):
-    colors = ["#192937", "#164440", "#197b70", "#32b89e", "#77f3ce"]
+    colors = ["#151b23", "#033a16", "#196c2e", "#2ea043", "#56d364"]
     cells = []
     offset = (date.fromisoformat(days[0][0]).weekday() + 1) % 7
     columns = (offset + len(days) + 6) // 7
@@ -105,13 +103,13 @@ def graph(days):
     total = sum(day[2] for day in days)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 194" role="img">
 <title>{USER} · {total:,} contributions · {days[0][0]} – {days[-1][0]}</title>
-<rect width="100%" height="100%" rx="12" fill="#081422"/>
+<rect width="100%" height="100%" rx="12" fill="#0d1117"/>
 <g font-family="Arial,sans-serif" font-size="16">
-<text x="24" y="35" fill="#77f3ce" font-weight="600">{total:,} contributions · @{USER}</text>
+<text x="24" y="35" fill="#f0f6fc" font-weight="600">{total:,} contributions · @{USER}</text>
 <text x="{width-24}" y="35" text-anchor="end" fill="#c6d6e5">{days[0][0]} – {days[-1][0]}</text>
 </g>
 <g id="weeks">{chr(10).join(cells)}</g>
-{arcade(columns)}
+{pacman(columns)}
 </svg>
 """
 
