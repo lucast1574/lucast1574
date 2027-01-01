@@ -42,33 +42,76 @@ class Calendar(HTMLParser):
         return days
 
 
+STEP_MS = 168
+
+
+def arcade(columns):
+    """Follow the cells in alternating directions, then fade out for the reset."""
+    route = ["M30.5 64.5"]
+    for row in range(7):
+        end = columns - 1 if row % 2 == 0 else 0
+        route.append(f"V{64.5 + row * 16} H{30.5 + end * 16}")
+    duration = (columns * 7 - 1) * STEP_MS
+    return f"""
+<style>
+.runner {{display:none}}
+@media (prefers-reduced-motion: no-preference) {{
+  .runner {{
+    display:inline;
+    offset-path:path('{" ".join(route)}');
+    offset-rotate:auto;
+    animation:travel {duration}ms linear infinite;
+  }}
+  #weeks rect {{
+    transform-box:fill-box;
+    transform-origin:center;
+    animation:eat {duration}ms linear var(--hit) infinite;
+  }}
+  #jaw {{animation:bite {STEP_MS}ms ease-in-out infinite}}
+  @keyframes travel {{
+    0%,99% {{opacity:1}}
+    100% {{offset-distance:100%;opacity:0}}
+  }}
+  @keyframes eat {{
+    0%,16%,100% {{transform:scale(1)}}
+    .24%,14% {{transform:scale(0)}}
+  }}
+  @keyframes bite {{50% {{transform:translateY(-5px)}}}}
+}}
+</style>
+<g class="runner">
+  <g stroke="#080c12" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="#c8fa73" d="M-10 7V-8H-6V-11H7V-8H11V0H-3V7Z"/>
+    <path fill="#080c12" d="M-5-7H8V-3H-5Z"/>
+    <path stroke="#fff" stroke-width="3" d="M3-5H6"/>
+    <path stroke="#c8fa73" d="M-7-8V-14H-3"/>
+    <path fill="#ffc477" d="M-12-5H-16V2H-12Z"/>
+    <path id="jaw" fill="#c8fa73" d="M-7 6H4V3H8V6H11V10H-7Z"/>
+  </g>
+</g>"""
+
+
 def graph(days):
-    colors = ["#202832", "#29462f", "#478044", "#86bc4d", "#c8fa73"]
-    weeks = []
+    colors = ["#192937", "#164440", "#197b70", "#32b89e", "#77f3ce"]
+    cells = []
     offset = (date.fromisoformat(days[0][0]).weekday() + 1) % 7
+    columns = (offset + len(days) + 6) // 7
     for i, (day, level, count) in enumerate(days, offset):
         col, row = divmod(i, 7)
         x, y = 24 + 16 * col, 58 + 16 * row
-        if col == len(weeks):
-            weeks.append([])
-        weeks[col].append(f'<rect x="{x}" y="{y}" width="13" height="13" rx="3" fill="{colors[level]}"><title>{day} · {count}</title></rect>')
-    columns = [f'<g style="animation-delay:{i * 65}ms">{"".join(week)}</g>' for i, week in enumerate(weeks)]
-    width = 48 + len(weeks) * 16
+        step = row * columns + (col if row % 2 == 0 else columns - 1 - col)
+        cells.append(f'<rect style="--hit:{step * STEP_MS}ms" x="{x}" y="{y}" width="13" height="13" rx="3" fill="{colors[level]}"><title>{day} · {count}</title></rect>')
+    width = 48 + columns * 16
     total = sum(day[2] for day in days)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 194" role="img">
 <title>{USER} · {total:,} contributions · {days[0][0]} – {days[-1][0]}</title>
-<style>
-@media(prefers-reduced-motion:no-preference) {{
-  #weeks > g {{animation:light 9s ease-in-out infinite}}
-  @keyframes light {{0%, 12%, 100% {{opacity:1}} 5% {{opacity:.58}}}}
-}}
-</style>
-<rect width="100%" height="100%" rx="12" fill="#0c1219"/>
-<g font-family="system-ui,sans-serif" font-size="16">
-<text x="24" y="35" fill="#c8fa73" font-weight="600">{total:,} contributions · @{USER}</text>
-<text x="{width-24}" y="35" text-anchor="end" fill="#b1bac4">{days[0][0]} – {days[-1][0]}</text>
+<rect width="100%" height="100%" rx="12" fill="#081422"/>
+<g font-family="Arial,sans-serif" font-size="16">
+<text x="24" y="35" fill="#77f3ce" font-weight="600">{total:,} contributions · @{USER}</text>
+<text x="{width-24}" y="35" text-anchor="end" fill="#c6d6e5">{days[0][0]} – {days[-1][0]}</text>
 </g>
-<g id="weeks">{chr(10).join(columns)}</g>
+<g id="weeks">{chr(10).join(cells)}</g>
+{arcade(columns)}
 </svg>
 """
 
