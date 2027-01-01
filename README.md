@@ -38,61 +38,15 @@ I'm always excited to dive into **new technologies** and frameworks, eager to bu
   <img src="assets/about/apec.svg" width="150" alt="APEC Hackathon Regional Winner">
 </p>
 
-<!--Intro start-->
-## 🔧 Skills
+## Development Stack
 
-- **Documentation:** Notion
-- **Frameworks:** Spring Boot, Django, Strapi, Trcp, Angular, Vue, React, Next.js, Node.js, Serverless
-- **Databases:** MySQL, SQLServer, PostgreSQL, MongoDB,
-- **Languages:** Go, C++, Python, PHP, Java, HTML, CSS3, TypeScript, JavaScript, Dart
-- **Design:** Photoshop, Premiere Pro, After Effects, Audition, Cinema4D
-- **Others:** Blockchain y Web3, Machine Learning, Kubernetes, Docker, AWS
-
-- 💬 Ask me about **any technology you find here**
-
-- 📫 Feel free to reach me out **lucasraulsa@outlook.com**
-
-- 🏠 Don't hesitate to drop me a **👋** on LinkedIn –  [lucassantillana](https://www.linkedin.com/in/lucassantillana/) my username!
-<!--Intro end-->
-
-<p align="center"><img src="assets/stack-header.svg" width="100%" alt="Development stack — Web applications, backend services, and mobile experiences"></p>
-
-<table align="center">
-  <tr>
-    <td width="420" align="center" valign="top">
-      <p><sub>01 / INTERFACES</sub></p><h3>Web</h3>
-      <p><img src="https://skillicons.dev/icons?i=svelte,ts,react,nextjs,tailwind&amp;theme=dark" height="40" alt="Svelte, TypeScript, React, Next.js, Tailwind CSS"></p>
-      <p><sub>Svelte · TypeScript · React<br>Next.js · Tailwind CSS</sub></p>
-    </td>
-    <td width="420" align="center" valign="top">
-      <p><sub>02 / SERVICES</sub></p><h3>Backend &amp; Systems</h3>
-      <p><img src="https://skillicons.dev/icons?i=py,django,go,rust,nodejs&amp;theme=dark" height="40" alt="Python, Django, Go, Rust, Node.js"></p>
-      <p><sub>Python · Django · Go<br>Rust · Node.js</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="420" align="center" valign="top">
-      <p><sub>03 / APPLICATIONS</sub></p><h3>Mobile</h3>
-      <p><img src="https://skillicons.dev/icons?i=flutter,dart,react&amp;theme=dark" height="40" alt="Flutter, Dart, React Native"></p>
-      <p><sub>Flutter · Dart · React Native<br>Cross-platform development</sub></p>
-    </td>
-    <td width="420" align="center" valign="top">
-      <p><sub>04 / FOUNDATIONS</sub></p><h3>Infrastructure &amp; Data</h3>
-      <p><img src="https://skillicons.dev/icons?i=docker,postgres,mongodb,git&amp;theme=dark" height="40" alt="Docker, PostgreSQL, MongoDB, Git"></p>
-      <p><sub>Docker · PostgreSQL · MongoDB · Git<br>Containers · Databases · Version control</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" valign="top">
-      <p><sub>05 / CLOUD &amp; OPERATIONS</sub></p><h3>DevOps</h3>
-      <p><img src="https://skillicons.dev/icons?i=firebase,supabase,aws,azure,gcp&amp;theme=dark" height="40" alt="Firebase, Supabase, AWS, Azure, Google Cloud"></p>
-      <p><sub>Firebase · Supabase · AWS · Azure · Google Cloud<br>Cloud services · Deployment · Operations</sub></p>
-    </td>
-  </tr>
-</table>
-
-<br>
-<br>
+<p align="center">
+  <img src="assets/stack/web.svg" width="396" alt="Web · Svelte, TypeScript, React, Next.js, Tailwind">
+  <img src="assets/stack/backend.svg" width="396" alt="Backend &amp; Systems · Python, Django, Go, Rust, Node.js">
+  <img src="assets/stack/mobile.svg" width="396" alt="Mobile · Flutter, Dart, React Native">
+  <img src="assets/stack/infra.svg" width="396" alt="Infrastructure &amp; Data · Docker, PostgreSQL, MongoDB, Git">
+  <img src="assets/stack/devops.svg" width="396" alt="DevOps · Firebase, Supabase, AWS, Azure, Google Cloud">
+</p>
 
 <!-- Connect with me -->
 
@@ -102,23 +56,16 @@ I'm always excited to dive into **new technologies** and frameworks, eager to bu
   </a>
 </p>
 
+## Connect With Me
 
-<!--h2 without bottom border-->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block"> 📫 Connect With Me🤝</h2></summary>
-  </ul>
-</div>
-
-<!--icons and links-->
 <p align="center">
-<a href="https://www.linkedin.com/in/lucassantillana/" target="_blank">
-<img align="center" src="https://user-images.githubusercontent.com/88904952/234979284-68c11d7f-1acc-4f0c-ac78-044e1037d7b0.png" alt="linkedin" height="50" width="50" />
-</a>
+  <a href="mailto:lucas@santillan.pro"><img width="360" src="assets/email.svg" alt="Email Lucas at lucas@santillan.pro"></a>
+  <a href="https://www.linkedin.com/in/lucassantillana/"><img width="360" src="assets/linkedin.svg" alt="LinkedIn · lucassantillana"></a>
 </p>
 
-<h2 align="center">GitHub stats</h2>
+## GitHub stats
 
 <p align="center">
-  <img width="47%" src="assets/github-activity.svg" alt="GitHub activity summary for Lucas Santillan">&emsp;<img width="47%" src="assets/github-languages.svg" alt="Most-used languages across Lucas Santillan’s public repositories">
+  <img width="396" src="https://raw.githubusercontent.com/lucast1574/lucast1574/refs/heads/main/assets/github-activity.svg" alt="GitHub activity and weekly contributions">
+  <img width="396" src="https://raw.githubusercontent.com/lucast1574/lucast1574/refs/heads/main/assets/github-languages.svg" alt="Top languages by lines of code in public repositories">
 </p>
