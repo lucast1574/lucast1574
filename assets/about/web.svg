@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 156" fill="#77f3ce">
+<title>Web Development</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+  #code {stroke-dasharray:26;animation:type 4s steps(8) infinite}
+  @keyframes type {0%,100% {stroke-dashoffset:26} 45%,90% {stroke-dashoffset:0}}
+  #pointer {animation:move 4s ease-in-out infinite}
+  @keyframes move {45%,70% {transform:translate(-12px,-9px)}}
+}
+</style>
+<rect x="6" y="6" width="188" height="144" rx="16" fill="#0c1724" stroke="#213145"/>
+<g transform="translate(100 61)">
+<ellipse cy="40" rx="53" ry="5" fill="#060e18"/>
+<path d="M-12 26h24v11h12v4h-48v-4h12z" fill="#438e88"/>
+<rect x="-49" y="-36" width="98" height="68" rx="7"/>
+<rect x="-45" y="-32" width="90" height="59" rx="4" fill="#112e38"/>
+<g fill="#ff937d"><circle cx="-38" cy="-25" r="2"/><circle cx="-31" cy="-25" r="2" fill="#ffd887"/><circle cx="-24" cy="-25" r="2" fill="#77f3ce"/></g>
+<path d="M-45-18h90" stroke="#38747b"/>
+<path d="M-24-5l-11 9 11 9M-10-5L1 4l-11 9" stroke="#77f3ce" stroke-width="4" fill="none"/>
+<path d="M-14-8l-6 24" stroke="#f1f9ff" stroke-width="3"/>
+<g stroke-width="4" id="code"><path d="M10-5h24M10 11h14" stroke="#92baff"/><path d="M10 3h17" stroke="#ffd887"/></g>
+<path d="M30 14l4 23 6-7 6 8 5-4-6-8 8-2z" fill="#fff" stroke="#061522" stroke-width="2" id="pointer"/>
+</g>
+<text x="100" y="130" text-anchor="middle" font-family="Arial,sans-serif" font-weight="600" font-size="15" fill="#f2f6ff">Web Development</text>
+</svg>

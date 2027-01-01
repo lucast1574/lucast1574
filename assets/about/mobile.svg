@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 156" fill="#96caff">
+<title>Mobile Development</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+  #message,#check {animation:pop 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+  #check {animation-delay:.6s}
+  @keyframes pop {0%,82%,100% {transform:scale(1)} 88% {transform:scale(.35)} 95% {transform:scale(1.08)}}
+}
+</style>
+<rect x="6" y="6" width="188" height="144" rx="16" fill="#0c1724" stroke="#213145"/>
+<g transform="translate(100 61)">
+<ellipse cy="40" rx="53" ry="5" fill="#060e18"/>
+<rect x="-23" y="-40" width="46" height="82" rx="10"/>
+<rect x="-19" y="-36" width="38" height="74" rx="7" fill="#102744"/>
+<path d="M-6-32H6M-7 33H7" stroke="#96caff" stroke-width="2" stroke-linecap="round"/>
+<rect x="-14" y="-24" width="28" height="21" rx="3" fill="#305582"/>
+<path d="M-13-5l11-13 6 7 4-4 6 10z"/><circle cx="8" cy="-19" r="3" fill="#ffe18e"/>
+<path stroke="#618bb5" stroke-width="3" d="M-13 6h26M-13 13H6M-13 20H9"/>
+<g id="message"><path d="M8-21h37v22H25l-8 7V1H8z" fill="#77f3ce" stroke="#0c1724" stroke-width="2"/>
+<path stroke="#124645" stroke-width="3" d="M15-13h23M15-7h14"/></g>
+<g id="check"><circle cx="-25" cy="18" r="12" fill="#bdb3ff"/><path d="M-31 18l4 4 8-9" stroke="#192749" stroke-width="3" fill="none"/></g>
+</g>
+<text x="100" y="130" text-anchor="middle" font-family="Arial,sans-serif" font-weight="600" font-size="15" fill="#f2f6ff">Mobile Development</text>
+</svg>

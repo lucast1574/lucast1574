@@ -14,32 +14,30 @@
 
 <img src="https://raw.githubusercontent.com/lucast1574/lucast1574/refs/heads/main/assets/contributions.svg" width="100%" alt="Daily GitHub contributions by lucast1574 over the past year">
 
-#
+## About Me!
 
-## 👋 About Me!
+I'm a **passionate software developer** with a strong enthusiasm for **continuous learning** and exploration in the tech world.
 
-I'm a **passionate software developer** 🌟 with a strong enthusiasm for **continuous learning** 📚 and exploration in the tech world 💻.
+### My Interests
 
-### 🌐 My Interests
-- **Web Development** 🌍
-- **Mobile Development** 📲
-- **Machine Learning** 🤖  
-- **Systems Programming** 🛠️  
+<p align="center">
+  <img src="assets/about/web.svg" width="160" alt="Web Development">
+  <img src="assets/about/mobile.svg" width="160" alt="Mobile Development">
+  <img src="assets/about/ml.svg" width="160" alt="Machine Learning">
+  <img src="assets/about/systems.svg" width="160" alt="Systems Programming">
+</p>
 
+I'm always excited to dive into **new technologies** and frameworks, eager to build innovative solutions and grow as a developer.
 
-🚀 I'm always excited to dive into **new technologies** and frameworks, eager to build innovative solutions and grow as a developer. 💡
+## Milestones
 
-
-
-## 🤓☝️ Milestones
-
-- ⭐ Github Star ⭐
-- 🧊 MSP Founder
-- ▶️ Youtuber +5k Followers
-- </> Full Stack Developer
-- 👾 APEC Hackathon Regional Winner
-
-#
+<p align="center">
+  <img src="assets/about/github.svg" width="150" alt="GitHub Star">
+  <img src="assets/about/msp.svg" width="150" alt="MSP Founder">
+  <img src="assets/about/youtube.svg" width="150" alt="YouTube 5k+ followers">
+  <img src="assets/about/developer.svg" width="150" alt="Full Stack Developer">
+  <img src="assets/about/apec.svg" width="150" alt="APEC Hackathon Regional Winner">
+</p>
 
 <!--Intro start-->
 ## 🔧 Skills

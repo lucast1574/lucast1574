@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 156" fill="#c4b3ff">
+<title>Machine Learning</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+  #signal {stroke-dasharray:8 90;animation:flow 2s linear infinite}
+  @keyframes flow {to {stroke-dashoffset:-98}}
+  #eyes {animation:blink 4s ease-in-out infinite}
+  @keyframes blink {45%,52% {transform:scaleY(1)} 48% {transform:scaleY(.1)}}
+}
+</style>
+<rect x="6" y="6" width="188" height="144" rx="16" fill="#0c1724" stroke="#213145"/>
+<g transform="translate(100 61)">
+<ellipse cy="40" rx="53" ry="5" fill="#060e18"/>
+<g fill="none" stroke="#957bff" stroke-width="1.6">
+<path d="M-43-20L0-32 43-18 0 0-43-20V20L0 0 43 18 0 32-43 20M-43 0L0-32V32L-43 0H0M43 18L0-32M43-18L0 32"/>
+<path id="signal" stroke="#fff" stroke-width="3" d="M-43-20L0 0 43-18M-43 20L0 32 43 18"/></g>
+<g stroke="#262049" stroke-width="3"><circle cx="-43" cy="-20" r="7"/><circle cx="-43" r="7"/><circle cx="-43" cy="20" r="7"/>
+<g fill="#9ecaff"><circle cy="-32" r="8"/><circle cy="32" r="8"/></g>
+<g fill="#77f3ce"><circle cx="43" cy="-18" r="8"/><circle cx="43" cy="18" r="8"/></g></g>
+<rect x="-17" y="-14" width="34" height="28" rx="9" stroke="#302b56" stroke-width="3"/>
+<path id="eyes" d="M-6-5V5M6-5V5" stroke="#24204a" stroke-width="5" stroke-linecap="round"/>
+</g>
+<text x="100" y="130" text-anchor="middle" font-family="Arial,sans-serif" font-weight="600" font-size="15" fill="#f2f6ff">Machine Learning</text>
+</svg>

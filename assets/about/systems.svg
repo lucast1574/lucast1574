@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 156" fill="#ffba81">
+<title>Systems Programming</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+  #cursor {animation:blink 1.5s steps(1) infinite}
+  @keyframes blink {50% {opacity:0}}
+  #data {animation:transfer 2.5s ease-in-out infinite}
+  @keyframes transfer {0%,100% {opacity:.2;transform:translateX(-5px)} 50% {opacity:1;transform:translateX(4px)}}
+}
+</style>
+<rect x="6" y="6" width="188" height="144" rx="16" fill="#0c1724" stroke="#213145"/>
+<g transform="translate(100 61)">
+<ellipse cy="40" rx="53" ry="5" fill="#060e18"/>
+<g stroke="#c27b54" stroke-width="4" fill="none">
+<path id="pins" d="M-22-37V37M-11-37V37M0-37V37M11-37V37M22-37V37M-38-22H38M-38-11H38M-38 0H38M-38 11H38M-38 22H38"/>
+</g>
+<rect x="-31" y="-30" width="62" height="62" rx="7"/>
+<rect x="-25" y="-24" width="50" height="50" rx="4" fill="#392c30"/>
+<path d="M-16-9l11 10-11 10" stroke="#ffba81" stroke-width="5" fill="none"/>
+<path id="cursor" d="M0 10h15" stroke="white" stroke-width="4"/>
+<g id="data" fill="#ffda97"><path d="M-55-13h7v6h-7zm5 19h7v6h-7zm95-15h7v6h-7zm6 14h7v6h-7z"/></g>
+</g>
+<text x="100" y="130" text-anchor="middle" font-family="Arial,sans-serif" font-weight="600" font-size="15" fill="#f2f6ff">Systems Programming</text>
+</svg>
